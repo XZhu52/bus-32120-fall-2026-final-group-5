@@ -3,8 +3,8 @@
    Will it still be played? A six-month early warning for Steam games
    Group 5
 
-   Tables (each loaded from the CSV file of the same name in data/).
-   We made these CSV files ourselves: data_collection.ipynb downloads
+   Tables (each loaded from the CSV file of the same name in appendix/data/).
+   We made these CSV files ourselves: appendix/data_collection.ipynb downloads
    the data from the Steam store API, the Steam news API, SteamSpy and
    SteamCharts, and saves the results as CSV. No ready-made dataset
    was used.

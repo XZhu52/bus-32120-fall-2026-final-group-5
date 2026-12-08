@@ -3,7 +3,7 @@
    Group 5
 
    Run this file once, before final_queries.sql. It creates empty tables
-   with the right column types. Then load each CSV file from data/ into
+   with the right column types. Then load each CSV file from appendix/data/ into
    the table with the same name (see README.md).
    ===================================================================== */
 

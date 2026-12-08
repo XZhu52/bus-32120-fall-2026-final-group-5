@@ -13,22 +13,34 @@ what pattern does player retention follow over time, and what can we learn from 
 | Required item | File |
 | --- | --- |
 | Final, polished Python notebook (introduction, EDA, models, conclusion) | `final_report.ipynb` |
-| SQL queries, separate from the Python (13 queries, each commented) | `final_queries.sql` (tables: `create_tables.sql`) |
+| SQL queries, separate from the Python (13 queries, each commented) | `final_queries.sql` |
 | Presentation deck | `final_presentation.pdf` |
-| Appendix (optional) | `appendix.ipynb` |
+| Appendix (optional) | the `appendix/` folder |
 
 ## Files
+
+```
+final_report.ipynb        the final report
+final_queries.sql         all 13 SQL queries
+create_tables.sql         run once before final_queries.sql
+final_presentation.pdf    the presentation slides
+appendix/
+    appendix.ipynb        two approaches we tried and dropped
+    data_collection.ipynb downloads all the data
+    final_game_list.csv   the 500 games we started with
+    data/                 the CSV files used by the notebooks and the SQL
+```
 
 | File | What it is |
 | --- | --- |
 | `final_report.ipynb` | The final report: introduction, data checks, analysis, two models, conclusion |
 | `final_queries.sql` | All 13 SQL queries, each commented with what it does, how, why, and its output |
-| `create_tables.sql` | Creates the five tables in Snowflake before the CSV files are loaded |
+| `create_tables.sql` | Creates the five tables in Snowflake. It sits next to `final_queries.sql` because the queries need these tables: run it once, load the CSV files, then run the queries |
 | `final_presentation.pdf` | The slides used for the in-class presentation |
-| `appendix.ipynb` | Two approaches we tried and dropped, with the reasons |
-| `data_collection.ipynb` | Downloads all the data and saves it to `data/` (takes about 50 minutes) |
-| `final_game_list.csv` | All 500 games we started with: whether each is in the final sample, why not if excluded, and its type |
-| `data/` | The CSV files used by the notebooks and the SQL |
+| `appendix/appendix.ipynb` | Two approaches we tried and dropped, with the reasons |
+| `appendix/data_collection.ipynb` | Downloads all the data and saves it to `appendix/data/` (takes about 50 minutes) |
+| `appendix/final_game_list.csv` | All 500 games we started with: whether each is in the final sample, why not if excluded, and its type |
+| `appendix/data/` | The CSV files used by the notebooks and the SQL |
 
 ## Data sources
 
@@ -40,18 +52,19 @@ what pattern does player retention follow over time, and what can we learn from 
 | Steam news API | `announcements.csv` | official announcement |
 | Steam review histogram | `monthly_reviews.csv` (appendix only) | game and month |
 
-All data was collected by our own API and web requests in `data_collection.ipynb`; no ready-made
-dataset was used. The CSV files in `data/` are a saved copy of those results from 3 December 2026,
+All data was collected by our own API and web requests in `appendix/data_collection.ipynb`; no
+ready-made dataset was used. The CSV files in `appendix/data/` are a saved copy of those results from 3 December 2026,
 kept so the report and the SQL always use the same data (months up to November 2026 are complete).
 
 ## How to run
 
-1. **Python.** Open `final_report.ipynb` and `appendix.ipynb` and run all cells. They read the CSV
-   files in `data/`, so there is no need to run `data_collection.ipynb` again. Libraries: pandas,
+1. **Python.** Open `final_report.ipynb` and `appendix/appendix.ipynb` and run all cells. Both read
+   the CSV files in `appendix/data/`, so there is no need to run `appendix/data_collection.ipynb`
+   again. Keep the folder layout as it is, because the notebooks find the data by these paths. Libraries: pandas,
    numpy, matplotlib, seaborn, scikit-learn (plus requests and beautifulsoup4 for data collection).
 2. **SQL (Snowflake).** In a Snowsight worksheet, choose a database and schema, then:
    * run `create_tables.sql` once. It creates the five empty tables with the right column types;
-   * load each CSV file in `data/` into the table with the same name (`games.csv` into `GAMES`,
+   * load each CSV file in `appendix/data/` into the table with the same name (`games.csv` into `GAMES`,
      and so on), with the first line read as the header and fields optionally enclosed by double
      quotes;
    * open `final_queries.sql` and run all queries in order. Q3, Q4 and Q7 create views that later
