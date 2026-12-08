@@ -1,0 +1,501 @@
+appid,name,release_date,is_free,price_usd,dlc_count,has_multiplayer,has_workshop,genres
+570,Dota 2,2013-07-09,True,0.0,2,True,True,Action|Strategy|Free To Play
+730,Counter-Strike 2,2012-08-21,True,0.0,1,True,True,Action|Free To Play
+440,Team Fortress 2,2007-10-10,True,0.0,1,True,True,Action|Free To Play
+578080,PUBG: BATTLEGROUNDS,2017-12-21,True,0.0,0,True,False,Action|Adventure|Massively Multiplayer|Free To Play
+1172470,Apex Legends™,2020-11-04,True,0.0,0,True,False,Action|Adventure|Free To Play
+1623730,Palworld,2026-07-09,False,29.99,1,True,True,Action|Adventure|Indie|RPG
+2767030,Marvel Rivals,2024-12-05,True,0.0,2,True,False,Action|Adventure|Casual|Massively Multiplayer|Racing|RPG|Strategy|Free To Play
+2358720,Black Myth: Wukong,2024-08-19,False,59.99,2,False,False,Action|Adventure|RPG
+252490,Rust,2018-02-08,False,39.99,5,True,True,Action|Adventure|Indie|Massively Multiplayer|RPG
+230410,Warframe,2013-03-25,True,0.0,14,True,True,Action|RPG|Free To Play
+304930,Unturned,2017-07-07,True,0.0,1,True,True,Action|Adventure|Casual|Indie|Free To Play
+1599340,Lost Ark,2022-02-11,True,0.0,1,True,False,Action|Adventure|Massively Multiplayer|RPG|Free To Play
+236390,War Thunder,2013-08-15,True,0.0,39,True,False,Action|Massively Multiplayer|Simulation|Free To Play
+2246340,Monster Hunter Wilds,2025-02-27,False,39.99,196,True,False,Action|Adventure|RPG
+552990,World of Warships,2017-11-15,True,0.0,24,True,False,Action|Casual|Massively Multiplayer|RPG|Simulation|Sports|Strategy|Free To Play
+553850,HELLDIVERS™ 2,2024-02-08,False,39.99,0,True,False,Action
+1245620,ELDEN RING,2022-02-24,False,59.99,3,True,False,Action|RPG
+4115450,Phantom Blade Zero,2026-10-28,False,59.99,1,False,False,Action|RPG
+291550,Brawlhalla,2017-10-17,True,0.0,5,True,False,Action|Indie|Free To Play
+431960,Wallpaper Engine,2018-11-16,False,4.99,1,False,True,Casual|Indie|Animation & Modeling|Design & Illustration|Photo Editing|Utilities
+359550,Tom Clancy's Rainbow Six Siege,2015-12-01,True,0.0,2,True,False,Action|Free To Play
+1086940,Baldur's Gate 3,2023-08-03,False,59.99,2,True,False,Adventure|RPG|Strategy
+1085660,Destiny 2,2019-10-01,True,0.0,12,True,False,Action|Adventure|Free To Play
+4000,Garry's Mod,2006-11-29,False,9.99,0,True,True,Casual|Indie|Simulation
+550,Left 4 Dead 2,2009-11-16,False,9.99,0,True,True,Action
+1091500,Cyberpunk 2077,2020-12-09,False,59.99,3,False,False,RPG
+413150,Stardew Valley,2016-02-26,False,14.99,1,True,False,Indie|RPG|Simulation
+945360,Among Us,2018-11-16,False,4.99,0,True,False,Casual
+238960,Path of Exile,2013-10-23,True,0.0,6,True,False,Action|Adventure|Indie|Massively Multiplayer|RPG|Free To Play
+242760,The Forest,2018-04-30,False,19.99,0,True,False,Action|Adventure|Indie|Simulation
+892970,Valheim,2026-09-09,False,29.99,1,True,False,Action|Adventure|Indie|RPG
+10,Counter-Strike,2000-11-01,False,9.99,0,True,False,Action
+899770,Last Epoch,2024-02-21,False,34.99,8,True,False,Action|Adventure|Indie|RPG
+292030,The Witcher 3: Wild Hunt — Remastered,2015-05-18,False,49.99,4,False,True,RPG
+438100,VRChat,2017-02-01,True,0.0,0,True,False,Adventure|Casual|Massively Multiplayer|Simulation|Sports|Free To Play|Early Access
+367520,Hollow Knight,2017-02-24,False,14.99,2,False,False,Action|Adventure|Indie
+1174180,Red Dead Redemption 2,2019-12-05,False,59.99,0,True,False,Action|Adventure
+227300,Euro Truck Simulator 2,2012-10-12,False,19.99,108,True,True,Indie|Simulation
+739630,Phasmophobia,2020-09-18,False,19.99,0,True,False,Action|Indie|Early Access
+444090,Paladins®,2018-05-08,True,0.0,8,True,False,Action|Adventure|Massively Multiplayer|Strategy|Free To Play
+218620,PAYDAY 2,2013-08-13,False,9.99,78,True,False,Action|RPG
+1222670,The Sims™ 4,2020-06-18,True,0.0,118,False,False,Adventure|Casual|Simulation|Free To Play
+346110,ARK: Survival Evolved,2017-08-27,False,14.99,18,True,True,Action|Adventure|Indie|Massively Multiplayer|RPG
+3164500,Schedule I,2025-03-24,False,19.99,0,True,False,Action|Indie|Simulation|Strategy|Early Access
+1203220,NARAKA: BLADEPOINT,2021-08-11,True,0.0,4,True,False,Action|Adventure|Massively Multiplayer|Free To Play
+2622380,ELDEN RING NIGHTREIGN,2025-05-29,False,39.99,1,True,False,Action|RPG
+1966720,Lethal Company,2023-10-23,False,9.99,0,True,False,Action|Adventure|Indie|Early Access
+3241660,R.E.P.O.,2025-02-26,False,9.99,0,True,False,Action|Early Access
+1240440,Halo Infinite,2021-11-15,True,0.0,1,True,False,Action|Free To Play
+322330,Don't Starve Together,2016-04-21,False,14.99,49,True,True,Action|Adventure|Indie|RPG|Simulation|Strategy
+582010,Monster Hunter: World,2018-08-08,False,29.99,200,True,False,Action
+381210,Dead by Daylight,2016-06-14,False,19.99,39,True,False,Action
+990080,Hogwarts Legacy,2023-02-10,False,59.99,1,False,False,Action|Adventure|RPG
+620,Portal 2,2011-04-18,False,9.99,1,True,True,Action|Adventure
+1046930,Dota Underlords,2019-06-20,True,0.0,0,True,False,Casual|Strategy|Free To Play
+444200,World of Tanks Blitz,2016-11-09,True,0.0,15,True,False,Action|Massively Multiplayer|Simulation|Strategy|Free To Play
+4262460,ROB RUN,2026-11-04,True,0.0,0,True,False,Action|Massively Multiplayer|RPG|Simulation|Free To Play|Early Access
+1665460,eFootball™,2021-09-29,True,0.0,0,True,False,Simulation|Sports|Free To Play
+648800,Raft,2022-06-20,False,19.99,0,True,False,Adventure|Indie|Simulation
+386360,SMITE®,2015-09-08,True,0.0,13,True,False,Action|Adventure|Casual|Indie|Massively Multiplayer|RPG|Simulation|Strategy|Free To Play
+1517290,Battlefield™ 2042,2021-11-19,False,59.99,2,True,False,Action|Adventure|Casual
+1030300,Hollow Knight: Silksong,2025-09-04,False,19.99,1,False,False,Action|Adventure|Indie
+80,Counter-Strike: Condition Zero,2004-03-01,False,9.99,0,True,False,Action
+550650,Black Squad,2019-06-26,True,0.0,2,True,False,Action|Free To Play
+548430,Deep Rock Galactic,2020-05-13,False,29.99,15,True,False,Action
+477160,Human Fall Flat,2016-07-22,False,19.99,1,True,True,Adventure|Casual|Indie|Simulation
+220,Half-Life 2,2004-11-16,False,9.99,1,False,True,Action
+70,Half-Life,1998-11-19,False,9.99,1,True,False,Action
+322170,Geometry Dash,2014-12-22,False,4.99,0,False,False,Action|Indie
+1326470,Sons Of The Forest,2024-02-22,False,29.99,0,True,False,Action|Adventure|Indie|Simulation
+433850,Z1 Battle Royale,2018-02-28,True,0.0,0,True,False,Action|Adventure|Free To Play|Massively Multiplayer
+250900,The Binding of Isaac: Rebirth,2014-11-04,False,14.99,5,True,False,Action
+304050,Trove,2015-07-09,True,0.0,12,True,True,Action|Adventure|Casual|Massively Multiplayer|RPG|Free To Play
+284160,BeamNG.drive,2015-05-29,False,24.99,0,True,False,Racing|Simulation|Early Access
+239140,Dying Light,2015-01-26,False,24.99,41,True,True,Action|Adventure|RPG
+526870,Satisfactory,2024-09-10,False,39.99,2,True,False,Adventure|Indie|Simulation|Strategy
+261550,Mount & Blade II: Bannerlord,2022-10-25,False,49.99,3,True,True,Action|Indie|RPG|Simulation|Strategy
+767560,War Robots,2018-04-04,True,0.0,0,True,False,Action|Free To Play
+532210,Life is Strange 2,2018-09-26,True,0.0,6,False,False,Adventure
+219990,Grim Dawn,2016-02-25,False,24.99,9,True,False,Action|Adventure|Indie|RPG
+1426210,It Takes Two,2021-03-25,False,39.99,1,True,False,Action|Adventure
+814380,Sekiro™: Shadows Die Twice - GOTY Edition,2019-03-21,False,59.99,0,False,False,Action|Adventure
+2050650,Resident Evil 4,2023-03-23,False,39.99,27,False,False,Action|Adventure
+240,Counter-Strike: Source,2004-11-01,False,9.99,0,True,False,Action
+1407200,World of Tanks,2021-04-28,True,0.0,37,True,False,Action|Massively Multiplayer|Simulation|Free To Play
+221100,DayZ,2018-12-13,False,49.99,3,True,True,Action|Adventure|Massively Multiplayer
+3240220,Grand Theft Auto V Enhanced,2025-03-04,False,44.99,0,True,False,Action|Adventure|Racing
+289070,Sid Meier’s Civilization® VI,2016-10-20,False,59.99,10,True,True,Strategy
+251570,7 Days to Die,2024-07-25,False,44.99,17,True,False,Action|Adventure|Indie|RPG|Simulation|Strategy
+218230,PlanetSide 2,2012-11-20,True,0.0,0,True,False,Action|Massively Multiplayer|Free To Play
+1238810,Battlefield™ V,2020-10-22,False,49.99,2,True,False,Action
+255710,Cities: Skylines,2015-03-10,False,29.99,79,False,True,Simulation|Strategy
+224260,No More Room in Hell,2013-10-31,True,0.0,1,True,True,Action|Indie|Free To Play
+264710,Subnautica,2018-01-23,False,29.99,1,False,False,Adventure|Indie
+8870,BioShock Infinite,2013-03-25,False,29.99,5,False,False,Action
+594650,Hunt: Showdown 1896,2019-08-27,False,29.99,83,True,False,Action
+489520,Minion Masters,2019-05-24,True,0.0,22,True,False,Action|Adventure|Indie|RPG|Strategy|Free To Play
+632360,Risk of Rain 2,2020-08-11,False,24.99,7,True,False,Action|Indie
+700330,SCP: Secret Laboratory,2017-12-29,True,0.0,0,True,False,Action|Casual|Indie|RPG|Free To Play
+306130,The Elder Scrolls® Online,2017-05-22,False,19.99,6,True,False,Action|Adventure|Massively Multiplayer|RPG
+211500,RaceRoom Racing Experience,2013-02-12,True,0.0,0,True,False,Racing|Simulation|Sports|Free To Play
+275850,No Man's Sky,2016-08-12,False,59.99,1,True,False,Action|Adventure
+976730,Halo: The Master Chief Collection,2019-12-03,False,39.99,6,True,True,Action
+1551360,Forza Horizon 5,2021-11-08,False,59.99,52,True,False,Action|Adventure|Racing|Simulation|Sports
+8930,Sid Meier's Civilization® V,2010-09-21,False,29.99,15,True,False,Strategy
+377160,Fallout 4,2015-11-09,False,19.99,10,False,False,RPG
+766570,Russian Fishing 4,2021-11-10,True,0.0,2,True,False,Adventure|Casual|Massively Multiplayer|RPG|Simulation|Sports|Free To Play
+1721470,Poppy Playtime,2021-10-12,True,0.0,4,False,False,Action|Adventure|Indie
+300,Day of Defeat: Source,2010-07-12,False,9.99,0,True,False,Action
+1468810,鬼谷八荒 Tale of Immortal,2023-05-26,False,19.99,4,False,True,Action|Adventure|Indie|RPG|Simulation
+1229490,ULTRAKILL,2020-09-03,False,29.99,0,False,False,Action|Indie|Early Access
+588430,Fallout Shelter,2017-03-29,True,0.0,0,False,False,RPG|Simulation|Free To Play
+333930,Dirty Bomb®,2015-06-02,True,0.0,0,True,False,Action|Free To Play
+393380,Squad,2020-09-23,False,49.99,25,True,True,Action|Indie|Massively Multiplayer|Strategy
+1049590,Eternal Return,2023-07-19,True,0.0,2,True,False,
+883710,Resident Evil 2,2019-01-24,False,39.99,13,False,False,Action
+1144200,Ready or Not,2023-12-13,False,49.99,6,True,False,Action|Adventure|Indie
+1172620,Sea of Thieves: 2026 Edition,2020-06-03,False,39.99,6,True,False,Action|Adventure
+391540,Undertale,2015-09-15,False,9.99,1,False,False,Indie|RPG
+489830,The Elder Scrolls V: Skyrim Special Edition,2016-10-27,False,39.99,2,False,False,RPG
+1794680,Vampire Survivors,2022-10-20,False,4.99,9,True,False,Action|Casual|Indie|RPG
+221380,Age of Empires II (Retired),2013-04-09,False,19.99,3,True,True,Strategy
+2183900,"Warhammer 40,000: Space Marine 2",2024-09-09,False,59.99,30,True,False,Action|Adventure|RPG
+1782210,Crab Game,2021-10-29,True,0.0,0,True,False,Action|Casual|Free To Play|Indie|Racing
+1145360,Hades,2020-09-17,False,24.99,1,False,False,Action|Indie|RPG
+394360,Hearts of Iron IV,2016-06-06,False,49.99,29,True,True,Simulation|Strategy
+1677740,Stumble Guys,2021-10-07,True,0.0,0,True,False,Action|Casual|Indie|Massively Multiplayer|Racing|Free To Play
+268910,Cuphead,2017-09-29,False,19.99,3,True,False,Action|Indie
+219640,Chivalry: Medieval Warfare,2012-10-16,False,24.99,2,True,True,Action|Indie
+319630,Life is Strange - Episode 1,2015-01-29,True,0.0,1,False,False,Action|Adventure
+1118200,People Playground,2019-07-23,False,9.99,0,False,True,Action|Casual|Indie|Simulation
+1286830,STAR WARS™: The Old Republic™,2020-07-21,True,0.0,5,True,False,Massively Multiplayer|RPG|Free To Play
+397900,Business Tour - Board Game with Online Multiplayer,2017-07-27,True,0.0,10,True,True,Adventure|Casual|Indie|Massively Multiplayer|Simulation|Strategy|Free To Play
+698780,Doki Doki Literature Club!,2017-10-06,True,0.0,1,False,False,Casual|Free To Play|Indie
+223710,Cry of Fear,2013-04-25,True,0.0,0,True,False,Action|Adventure|Indie
+376210,The Isle,2015-12-01,False,19.99,0,True,False,Action|Adventure|Indie|Massively Multiplayer|Simulation|Early Access
+844870,KurtzPel,2019-04-30,True,0.0,0,True,False,Action|Free To Play|Early Access
+601150,Devil May Cry 5,2019-03-07,False,29.99,32,True,False,Action
+311210,Call of Duty®: Black Ops III,2015-11-05,False,59.99,10,True,True,Action|Adventure
+588650,Dead Cells,2018-08-06,False,24.99,8,False,True,Action|Adventure|Indie
+278360,A Story About My Uncle,2014-05-28,False,14.99,0,False,False,Adventure|Casual|Indie
+304390,FOR HONOR™,2017-02-13,False,29.99,59,True,False,Action
+677620,Splitgate,2019-05-24,True,0.0,0,True,False,Action|Free To Play|Indie
+387990,Scrap Mechanic,2026-07-24,False,28.99,2,True,True,Action|Adventure|Indie|Simulation
+552500,Warhammer: Vermintide 2,2018-03-08,False,29.99,21,True,False,Action|Indie|RPG
+222880,Insurgency,2014-01-22,False,14.99,0,True,True,Action|Indie|Strategy
+400,Portal,2007-10-10,False,9.99,2,False,False,Action
+427520,Factorio,2020-08-14,False,35.0,3,True,False,Casual|Indie|Simulation|Strategy
+365670,Blender,2015-04-24,True,0.0,0,False,False,Animation & Modeling|Design & Illustration|Video Production
+1237970,Titanfall® 2,2020-06-18,False,29.99,5,True,False,Action
+363970,Clicker Heroes,2015-05-13,True,0.0,6,False,False,Adventure|Casual|Indie|RPG|Simulation|Strategy|Free To Play
+518790,theHunter: Call of the Wild™,2017-02-16,True,19.99,62,True,False,Adventure|Simulation|Sports
+1868140,DAVE THE DIVER,2023-06-28,False,19.99,7,False,False,Adventure|Casual|RPG|Simulation
+1145350,Hades II,2025-09-25,False,29.99,1,False,False,Action|Indie|RPG
+435150,Divinity: Original Sin 2 - Definitive Edition,2017-09-14,False,44.99,3,True,True,Adventure|RPG|Strategy
+374320,DARK SOULS™ III,2016-04-11,False,59.99,3,True,False,Action
+1903340,Clair Obscur: Expedition 33,2025-04-24,False,59.99,4,False,False,Action|RPG
+1222140,Detroit: Become Human,2020-06-18,False,39.99,0,False,False,Action|Adventure
+244210,Assetto Corsa,2014-12-19,False,19.99,11,True,False,Indie|Racing|Simulation|Sports
+7670,BioShock™,2007-08-21,False,19.99,0,False,False,Action|RPG
+236850,Europa Universalis IV,2013-08-13,False,49.99,33,True,True,Simulation|Strategy
+761890,Albion Online,2018-05-16,True,0.0,0,True,False,Massively Multiplayer|RPG|Free To Play
+232770,POSTAL,1997-11-14,True,0.0,1,False,False,Action|Indie
+630,Alien Swarm,2010-07-19,True,0.0,0,True,False,Action|Free To Play
+233450,Prison Architect,2015-10-06,False,29.99,12,False,True,Indie|Simulation|Strategy
+646570,Slay the Spire,2019-01-23,False,24.99,1,False,True,Indie|Strategy
+238460,BattleBlock Theater®,2014-05-15,False,14.99,0,True,True,Action|Adventure|Casual|Indie
+555570,Infestation: The New Z,2016-11-22,True,0.0,0,True,False,Action|Indie|Massively Multiplayer|RPG|Free To Play
+286690,METRO 2033 Redux,2014-08-25,False,19.99,0,False,False,Action
+223750,DCS World Steam Edition,2013-08-02,True,0.0,182,True,False,Simulation|Free To Play
+268500,XCOM® 2,2016-02-04,False,19.99,6,False,True,Strategy
+386180,Crossout Remastered,2017-07-26,True,0.0,34,True,False,Action|Adventure|Massively Multiplayer|Racing|Free To Play
+2709570,Supermarket Together,2024-08-09,True,0.0,1,True,False,Casual|Indie|Simulation|Free To Play
+391220,Rise of the Tomb Raider™,2016-02-09,False,29.99,0,False,False,Action|Adventure
+728880,Overcooked! 2,2018-08-07,False,24.99,6,True,False,Action|Casual|Indie
+1332010,Stray,2022-07-19,False,29.99,1,False,False,Adventure|Indie
+356190,Middle-earth™: Shadow of War™,2017-10-09,False,49.99,8,False,False,Action|Adventure|RPG
+1593500,God of War,2022-01-14,False,49.99,0,False,False,Action|Adventure|RPG
+534380,Dying Light 2 Stay Human: Reloaded Edition,2022-02-03,False,59.99,16,True,False,Action|Adventure|RPG
+447040,Watch_Dogs® 2,2016-11-28,False,49.99,30,True,False,Action|Adventure
+240720,Getting Over It with Bennett Foddy,2017-12-06,False,7.99,0,False,False,Action
+225840,Sven Co-op,2016-01-22,True,0.0,0,True,False,Action|Casual|Indie|Free To Play
+962130,Grounded,2022-09-27,False,39.99,1,True,False,Action|Adventure
+231430,Company of Heroes 2,2013-06-25,False,19.99,5,True,True,Strategy
+1238840,Battlefield™ 1,2020-06-11,False,39.99,7,True,False,Action|Massively Multiplayer
+629760,MORDHAU,2019-04-29,False,29.99,9,True,False,Action|Indie
+674940,Stick Fight: The Game,2017-09-28,False,4.99,1,True,False,Action|Casual|Indie
+206420,Saints Row IV: Re-Elected,2013-08-19,False,19.99,0,True,True,Action|Adventure
+262060,Darkest Dungeon®,2016-01-19,False,24.99,7,False,False,Indie|RPG|Strategy
+500,Left 4 Dead,2008-11-17,False,9.99,0,True,False,Action
+782330,DOOM Eternal,2020-03-19,False,29.99,4,True,False,Action
+508440,Totally Accurate Battle Simulator,2021-04-01,False,19.99,1,True,False,Indie|Simulation|Strategy
+813780,Age of Empires II: Definitive Edition,2019-11-14,False,34.99,16,True,False,Strategy
+960090,Bloons TD 6,2018-12-17,False,13.99,3,True,False,Strategy
+881020,Granblue Fantasy: Relink,2024-01-31,False,59.99,33,True,False,Action|Adventure|RPG
+1771300,Kingdom Come: Deliverance II,2025-02-04,False,59.99,10,False,False,Action|Adventure|RPG
+241930,Middle-earth™: Shadow of Mordor™,2014-09-30,False,19.99,16,False,False,
+1304930,The Outlast Trials,2024-03-05,False,39.99,8,True,False,Action|Adventure|Indie
+380600,Fishing Planet,2017-08-28,True,0.0,71,True,False,Massively Multiplayer|Simulation|Sports|Free To Play
+294100,RimWorld,2018-10-17,False,34.99,10,False,True,Indie|Simulation|Strategy
+2623190,The Elder Scrolls IV: Oblivion Remastered,2025-04-22,False,49.99,1,False,False,RPG
+220240,Far Cry 3,2012-12-04,False,19.99,0,True,False,Action|Adventure
+208650,Batman™: Arkham Knight,2015-06-23,False,19.99,24,False,False,Action|Adventure
+812140,Assassin's Creed® Odyssey,2018-10-05,False,59.99,3,False,False,Action|Adventure|RPG
+2001120,Split Fiction,2025-03-06,False,49.99,1,True,False,Action|Adventure
+379720,DOOM,2016-05-12,False,19.99,1,True,False,Action
+1716740,Starfield,2023-09-05,False,49.99,5,False,False,RPG
+744900,Dead Frontier 2,2019-07-15,True,0.0,0,True,False,Action|Indie|Massively Multiplayer|RPG|Free To Play
+613100,House Flipper,2018-05-17,False,24.99,10,False,True,Action|Adventure|Casual|Indie|Massively Multiplayer|Simulation|Strategy
+424840,Little Nightmares,2017-04-27,False,19.99,9,False,False,Adventure
+620980,Beat Saber,2019-05-21,False,19.99,280,True,False,Indie
+457140,Oxygen Not Included,2019-07-30,False,24.99,8,False,False,Indie|Simulation
+6060,"STAR WARS™ Battlefront II (Classic, 2005)",2009-07-08,False,9.99,0,True,False,Action
+504370,Battlerite,2017-11-08,True,0.0,4,True,False,Action|Free To Play
+1366800,Crosshair X,2020-08-17,False,9.99,0,False,True,Action|Adventure|Indie|Software Training|Utilities
+311690,Enter the Gungeon,2016-04-05,False,14.99,0,True,False,Action|Adventure|Indie
+1203620,Enshrouded,2026-10-15,False,39.99,3,True,False,Action|Adventure|Indie|RPG
+504230,Celeste,2018-01-25,False,19.99,1,False,False,Action|Adventure|Indie
+225540,Just Cause™ 3,2015-11-30,False,19.99,12,False,False,Action|Adventure
+8190,Just Cause 2,2010-03-23,False,14.99,8,False,False,Action|Adventure
+1222680,Need for Speed™ Heat,2020-06-04,False,69.99,2,True,False,Action|Adventure|Racing|Sports
+1196590,Resident Evil Village,2021-05-06,False,39.99,7,False,False,Action
+740130,Tales of ARISE,2023-11-08,False,69.99,32,False,False,Action|RPG
+281990,Stellaris,2016-05-09,False,49.99,32,True,True,Simulation|Strategy
+1366540,Dyson Sphere Program,2021-01-20,False,19.99,2,False,False,Indie|Simulation|Strategy|Early Access
+546560,Half-Life: Alyx,2020-03-23,False,59.99,1,False,True,Action|Adventure
+1817070,Marvel’s Spider-Man Remastered,2022-08-12,False,59.99,0,False,False,Action|Adventure|Casual
+1446780,MONSTER HUNTER RISE,2022-01-12,False,39.99,252,True,False,Action
+2379780,Balatro,2024-02-20,False,14.99,1,False,False,Casual|Indie|Strategy
+298110,Far Cry® 4,2014-11-17,False,29.99,5,True,False,Action|Adventure
+285900,Gang Beasts,2017-12-12,False,19.99,1,True,False,Action|Adventure|Casual|Indie|Simulation
+563560,Alien Swarm: Reactive Drop,2017-04-20,True,0.0,0,True,True,Action|Free To Play
+286160,Tabletop Simulator,2015-06-05,False,19.99,43,True,True,Casual|Indie|RPG|Simulation|Strategy
+1604030,V Rising,2024-05-08,False,34.99,6,True,False,Action|Adventure|Massively Multiplayer
+671860,BattleBit Remastered,2023-06-15,False,14.99,1,True,False,Action|Massively Multiplayer|Early Access
+234140,Mad Max,2015-09-01,False,19.99,0,False,False,Action|Adventure
+3590,Plants vs. Zombies GOTY Edition,2009-05-05,False,4.99,0,False,False,Strategy
+223470,POSTAL 2,2012-11-02,False,9.99,2,False,True,Action|Adventure|Indie
+246620,Plague Inc: Evolved,2016-02-18,False,14.99,3,True,True,Casual|Indie|Simulation|Strategy
+304430,INSIDE,2016-07-07,False,24.99,0,False,False,Action|Adventure|Indie
+323190,Frostpunk,2018-04-24,False,29.99,7,False,False,Simulation|Strategy
+212500,The Lord of the Rings Online™,2012-06-06,True,0.0,0,True,False,Action|Adventure|Massively Multiplayer|RPG|Free To Play
+880940,Pummel Party,2018-09-20,False,14.99,0,True,True,Action|Casual|Indie
+1172380,STAR WARS Jedi: Fallen Order™,2019-11-14,False,39.99,0,False,False,Action|Adventure
+212680,FTL: Faster Than Light,2012-09-14,False,9.99,1,False,False,Indie|Simulation|Strategy
+701160,Kingdom Two Crowns,2018-12-11,False,19.99,9,True,False,Adventure|Indie|Simulation|Strategy
+1057090,Ori and the Will of the Wisps,2020-03-10,False,29.99,1,False,False,Action
+274190,Broforce,2015-10-15,False,14.99,1,True,False,Action|Adventure|Casual|Indie
+205100,Dishonored,2012-10-08,False,9.99,5,False,False,Action|Adventure
+466560,Northgard: Definitive Edition,2018-03-07,False,34.99,12,True,True,Adventure|Indie|Simulation|Strategy
+2881650,Content Warning,2024-04-01,False,7.99,0,True,False,Action|Adventure|Indie
+1942280,Brotato,2023-06-23,False,4.99,3,True,True,Action|Casual|Indie|RPG
+1943950,Escape the Backrooms,2025-10-23,False,9.99,1,True,False,Action|Indie
+594570,Total War: WARHAMMER II,2017-09-28,False,59.99,23,True,True,Action|Strategy
+219150,Hotline Miami,2012-10-23,False,9.99,1,False,False,Action|Indie
+2322010,God of War Ragnarök,2024-09-19,False,59.99,3,False,False,Action|Adventure|RPG
+582160,Assassin's Creed® Origins,2017-10-26,False,59.99,6,False,False,Action|Adventure|RPG
+871720,Ultimate Custom Night,2018-06-27,True,0.0,0,False,False,Action|Free To Play|Indie
+270880,American Truck Simulator,2016-02-02,False,19.99,62,True,True,Indie|Simulation
+552520,Far Cry® 5,2018-03-26,False,59.99,5,True,False,Action|Adventure
+1250,Killing Floor,2009-05-14,False,19.99,21,True,True,Action
+238320,Outlast,2013-09-04,False,14.99,1,False,False,Action|Adventure|Indie
+1832640,Mirror 2: Project X,2022-01-20,False,1.99,11,False,True,Adventure|Indie|RPG|Early Access
+475150,Titan Quest Anniversary Edition,2016-08-31,False,19.99,3,True,True,Action|RPG
+424370,Wolcen: Lords of Mayhem,2020-02-13,False,19.99,2,False,False,Action|Adventure|Indie|RPG
+1167630,Teardown,2022-04-21,False,29.99,4,True,True,Action|Indie|Simulation|Strategy
+884660,CRSED: Cuisine Royale,2018-06-15,True,0.0,0,True,False,Action|Massively Multiplayer|Free To Play
+601510,Yu-Gi-Oh! Duel Links,2017-11-16,True,0.0,0,True,False,Strategy|Free To Play
+365590,Tom Clancy’s The Division™,2016-03-07,False,29.99,11,True,False,Action|Adventure|RPG
+2399830,ARK: Survival Ascended,2023-10-25,False,44.99,20,True,False,Action|Adventure|Indie|Massively Multiplayer|RPG|Early Access
+397540,Borderlands 3,2020-03-13,False,59.99,2,True,False,Action|RPG
+1056960,Wolfenstein: Youngblood,2019-07-25,False,19.99,1,True,False,Action
+2186680,"Warhammer 40,000: Rogue Trader",2023-12-07,False,49.99,10,True,True,Action|Adventure|Indie|RPG|Strategy
+1056640,Phantasy Star Online 2 New Genesis,2020-08-05,True,0.0,14,True,False,Action|Massively Multiplayer|RPG|Free To Play
+312660,Sniper Elite 4,2017-02-13,False,59.99,13,True,False,Action|Adventure
+460930,Tom Clancy's Ghost Recon® Wildlands,2017-03-06,False,49.99,9,True,False,Action|Adventure
+1151340,Fallout 76,2020-04-14,False,39.99,4,True,False,RPG
+386940,Ultimate Chicken Horse,2016-03-04,False,14.99,1,True,False,Action|Casual|Indie
+2344520,Diablo® IV,2023-10-17,False,49.99,3,True,False,Action|Adventure|Casual|Massively Multiplayer|RPG
+362890,Black Mesa,2020-03-06,False,19.99,0,True,True,Action|Adventure|Indie
+274170,Hotline Miami 2: Wrong Number,2015-03-10,False,14.99,1,False,True,Action|Indie
+918570,Century: Age of Ashes,2021-12-02,True,0.0,17,True,False,Action|Indie|Racing|Free To Play
+431240,Golf With Your Friends,2020-05-19,False,49.99,18,True,True,Casual|Indie|Sports
+289650,Assassin's Creed® Unity,2014-11-11,False,29.99,2,True,False,Action|Adventure
+1289310,Helltaker,2020-05-11,True,0.0,1,False,False,Adventure|Free To Play|Indie
+640820,Pathfinder: Kingmaker — Enhanced Plus Edition,2018-09-25,False,19.99,6,False,False,Adventure|RPG
+335240,Transformice,2015-01-30,True,0.0,0,True,False,Free To Play|Indie|Massively Multiplayer
+8850,BioShock® 2,2010-02-09,False,19.99,1,True,False,Action
+1180380,Stay Out,2019-11-27,True,0.0,0,True,False,Action|Indie|Massively Multiplayer|RPG|Free To Play|Early Access
+220200,Kerbal Space Program,2015-04-27,False,39.99,2,False,True,Indie|Simulation
+1259420,Days Gone,2021-05-17,False,39.99,1,False,False,Action|Adventure
+4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,2026-10-28,False,19.99,1,False,False,Indie|RPG|Simulation|Strategy
+1142710,Total War: WARHAMMER III,2022-02-16,False,59.99,38,True,False,Action|Strategy
+1840,Source Filmmaker,2012-07-10,True,0.0,0,False,True,Animation & Modeling|Video Production
+1260320,Party Animals,2023-09-20,False,19.99,1,True,False,Action|Casual|Indie
+312990,The Expendabros,2014-08-05,True,0.0,0,True,False,Action|Adventure|Indie|Free To Play
+10090,Call of Duty: World at War,2008-11-18,False,19.99,0,True,False,Action
+1222700,A Way Out,2020-06-18,False,29.99,0,True,False,Action|Adventure|Indie
+302830,BLOCKADE 3D,2014-12-19,True,0.0,0,True,False,Action|Free To Play|Early Access
+359320,Elite Dangerous,2015-04-02,False,19.99,2,True,False,Action|Adventure|Massively Multiplayer|RPG|Simulation|Strategy
+219740,Don't Starve,2013-04-23,False,9.99,4,False,True,Adventure|Indie|Simulation
+617290,Remnant: From the Ashes,2019-08-19,False,39.99,2,True,False,Action|Adventure|RPG
+3097560,Liar's Bar,2024-10-02,False,6.99,0,True,False,Casual|Indie|Simulation|Strategy|Early Access
+1364780,Street Fighter™ 6,2023-06-01,False,39.99,11,True,False,Action|Adventure
+544810,KARDS - The WW2 Card Game,2020-04-15,True,0.0,3,True,False,Casual|Indie|Strategy|Free To Play
+412020,Metro Exodus,2020-02-14,False,29.99,3,False,False,Action
+379430,Kingdom Come: Deliverance,2018-02-13,False,29.99,13,False,False,Action|Adventure|RPG
+233860,Kenshi,2018-12-06,False,29.99,1,False,True,Action|Indie|RPG|Simulation|Strategy
+881100,Noita,2020-10-15,False,19.99,1,False,True,Action|Adventure|Indie|RPG|Simulation
+211820,Starbound,2016-07-22,False,14.99,1,True,True,Action|Adventure|Casual|Indie|RPG
+282070,This War of Mine,2014-11-14,False,19.99,8,False,True,Adventure|Indie|Simulation
+244850,Space Engineers,2019-02-28,False,19.99,21,True,True,Action|Indie|Simulation|Strategy
+440900,Conan Exiles Enhanced,2018-05-08,False,39.99,12,True,True,Action|Adventure|Massively Multiplayer|RPG|Simulation|Strategy
+2054970,Dragon's Dogma 2,2024-03-21,False,39.99,4,False,False,Action|RPG
+368230,Kingdom: Classic,2015-10-21,True,0.0,0,False,False,Indie|Simulation|Strategy
+1454400,Cookie Clicker,2021-09-01,False,4.99,1,False,True,Casual|Indie|Simulation|Strategy
+1371980,No Rest for the Wicked,2024-04-18,False,39.99,1,True,False,Action|Adventure|RPG|Early Access
+1845910,Dragon Age™: The Veilguard,2024-10-31,False,59.99,2,False,False,Action|Adventure|RPG|Strategy
+387290,Ori and the Blind Forest: Definitive Edition,2016-04-27,False,19.99,2,False,False,Action
+1158310,Crusader Kings III,2020-09-01,False,49.99,33,True,True,RPG|Simulation|Strategy
+2567870,Chained Together,2024-06-19,False,4.99,2,True,False,Adventure|Casual|Indie|Simulation
+355180,Codename CURE,2017-10-31,True,0.0,1,True,True,Action|Free To Play
+361420,ASTRONEER,2019-02-05,False,29.99,9,True,False,Adventure|Indie
+214490,Alien: Isolation,2014-10-06,False,39.99,7,False,False,Action
+213670,South Park™: The Stick of Truth™,2014-03-03,False,29.99,2,False,False,Action|Adventure|RPG
+307780,Mortal Kombat X,2015-04-13,False,19.99,23,True,False,Action
+629520,Soundpad,2017-09-30,False,4.99,0,False,False,Audio Production|Utilities
+50,Half-Life: Opposing Force,1999-11-01,False,4.99,0,True,False,Action
+774171,Muse Dash,2019-06-19,False,2.99,1,False,False,Action|Casual|Indie
+389730,TEKKEN 7,2017-06-01,False,39.99,24,True,False,Action|Sports
+269210,Hero Siege,2014-01-29,False,7.99,11,True,False,Action|Adventure|Indie|Massively Multiplayer|RPG
+845070,The Awesome Adventures of Captain Spirit,2018-06-25,True,0.0,0,False,False,Adventure|Free To Play
+214950,Total War: ROME II - Emperor Edition,2013-09-02,False,29.99,14,True,False,Strategy
+331470,Everlasting Summer,2014-11-19,True,0.0,0,False,False,Adventure|Casual|Indie|Free To Play
+368260,Marvel's Midnight Suns,2022-12-01,False,79.99,6,False,False,RPG|Strategy
+1520470,Soul Dossier,2021-03-29,True,0.0,0,True,False,Action|Adventure|Massively Multiplayer|RPG|Strategy|Free To Play
+335300,DARK SOULS™ II: Scholar of the First Sin,2015-04-01,False,39.99,0,True,False,Action|RPG
+646910,The Crew™ 2,2018-06-28,False,29.99,14,True,False,Action|Massively Multiplayer|Racing
+372000,Tree of Savior (English Ver.),2016-03-28,True,0.0,2,True,False,Massively Multiplayer|RPG|Free To Play
+678950,DRAGON BALL FighterZ,2018-01-26,False,59.99,30,True,False,Action
+644930,They Are Billions,2019-06-18,False,29.99,1,False,True,Strategy
+1363080,Manor Lords,2024-04-26,False,39.99,0,False,False,Simulation|Strategy|Early Access
+265630,Fistful of Frags,2014-05-09,True,0.0,1,True,True,Action|Indie|Free To Play
+235460,METAL GEAR RISING: REVENGEANCE,2014-01-09,False,29.99,0,False,False,Action
+221040,Resident Evil 6,2013-03-21,False,19.99,5,True,False,Action|Adventure
+1274570,DEVOUR,2021-01-28,False,9.99,2,True,False,Indie
+645630,Car Mechanic Simulator 2018,2017-07-28,False,19.99,21,False,True,Racing|Simulation
+1284210,Guild Wars 2®,2022-08-23,True,0.0,6,True,False,Adventure|Massively Multiplayer|RPG|Free To Play
+4500,S.T.A.L.K.E.R.: Shadow of Chernobyl,2007-03-20,False,19.99,0,True,False,Action|RPG
+1254120,Bless Unleashed,2021-08-06,True,0.0,5,True,False,Action|Massively Multiplayer|RPG|Free To Play
+815370,Green Hell,2019-09-05,False,27.99,1,True,False,Action|Adventure|Indie|Simulation
+383870,Firewatch,2016-02-09,False,19.99,1,False,False,Adventure|Indie
+2479810,Gray Zone Warfare,2024-04-30,False,39.99,0,True,False,Action|Massively Multiplayer|Simulation|Early Access
+1790600,DRAGON BALL: Sparking! ZERO,2024-10-10,False,49.99,12,True,False,Action
+287390,METRO Last Light Redux,2014-08-25,False,19.99,0,False,False,Action
+418460,Rising Storm 2: Vietnam,2017-05-30,False,24.99,12,True,True,Action|Massively Multiplayer|Simulation|Strategy
+305620,The Long Dark,2017-08-01,False,19.99,6,False,False,Adventure|Indie|Simulation|Strategy
+480490,Prey,2017-05-04,False,29.99,2,False,False,Action|Adventure
+581320,Insurgency: Sandstorm,2018-12-12,False,29.99,67,True,False,Action
+516750,My Summer Car,2025-01-08,False,14.99,0,False,False,Indie|Racing|Simulation
+1237950,STAR WARS™ Battlefront™ II,2020-06-11,False,39.99,0,True,False,Action|Adventure
+703080,Planet Zoo,2019-11-05,False,44.99,22,False,True,Casual|Simulation|Strategy
+414700,Outlast 2,2017-04-24,False,19.99,0,False,False,Action|Adventure|Indie
+2406770,Bodycam,2024-06-07,False,33.32,0,True,False,Action|Indie|Massively Multiplayer|Simulation|Strategy|Early Access
+2670630,Supermarket Simulator,2025-06-19,False,19.99,6,True,False,Casual|Indie|Simulation
+686810,Hell Let Loose,2021-07-27,False,49.99,36,True,False,Action|Indie|Massively Multiplayer|Simulation|Strategy
+207140,SpeedRunners,2016-04-19,False,14.99,3,True,True,Action|Casual|Indie|Racing|Sports
+1128810,RISK: Global Domination,2020-02-19,True,0.0,31,True,False,Casual|Strategy|Free To Play
+233130,Shadow Warrior,2013-09-26,False,29.99,1,False,False,Action|Adventure
+582660,Black Desert,2017-05-24,False,9.99,3,True,False,Action|Adventure|Massively Multiplayer|RPG|Strategy
+434650,Lost Castle / 失落城堡,2016-08-31,False,9.99,2,True,False,Action|Adventure|Indie|RPG
+976310,Mortal Kombat 11,2019-04-23,False,49.99,27,True,False,Action
+678960,CODE VEIN,2019-09-26,False,59.99,4,True,False,Action|RPG
+502500,ACE COMBAT™ 7: SKIES UNKNOWN,2019-01-31,False,59.99,21,True,False,Action|Simulation
+641990,The Escapists 2,2017-08-21,False,19.99,5,True,False,Indie|Simulation|Strategy
+1092790,Inscryption,2021-10-19,False,19.99,1,False,False,Adventure|Indie|Strategy
+2835570,Buckshot Roulette,2024-04-04,False,2.99,0,True,False,Action|Indie|Simulation
+848450,Subnautica: Below Zero,2021-05-13,False,29.99,1,False,False,Adventure|Indie
+209000,Batman™: Arkham Origins,2013-10-24,False,19.99,6,False,False,Action|Adventure
+319510,Five Nights at Freddy's,2014-08-19,False,4.99,0,False,False,Indie|Simulation
+207610,The Walking Dead,2012-04-24,False,14.99,1,False,False,Adventure
+414340,Hellblade: Senua's Sacrifice,2017-08-07,False,29.99,1,False,False,Action|Adventure|Indie
+418370,Resident Evil 7 Biohazard,2017-01-23,False,19.99,6,False,False,Action|Adventure
+403640,Dishonored 2,2016-11-11,False,29.99,0,False,False,Action
+1466860,Age of Empires IV: Anniversary Edition,2021-10-28,False,39.99,8,True,False,Strategy
+1030840,Mafia: Definitive Edition,2020-09-24,False,39.99,1,False,False,Action|Adventure
+367500,Dragon's Dogma: Dark Arisen,2016-01-15,False,29.99,1,False,False,Action|Adventure|RPG
+265930,Goat Simulator,2014-04-01,False,9.99,4,True,True,Casual|Indie|Simulation
+282140,SOMA,2015-09-21,False,29.99,0,False,True,Action|Adventure|Indie
+1361210,"Warhammer 40,000: Darktide",2022-11-30,False,39.99,13,True,False,Action|Adventure|RPG
+949230,Cities: Skylines II,2023-10-24,False,49.99,30,False,False,Simulation
+632470,Disco Elysium - The Final Cut,2019-10-15,False,39.99,2,False,False,RPG
+239030,"Papers, Please",2013-08-08,False,9.99,0,False,False,Adventure|Indie
+261640,Borderlands: The Pre-Sequel,2014-10-13,False,39.99,2,True,False,Action|RPG
+8500,EVE Online,2010-12-15,True,0.0,22,True,False,Action|Massively Multiplayer|RPG|Strategy|Free To Play
+1476970,IdleOn - The Incremental MMO,2025-11-06,True,0.0,0,True,False,Adventure|Casual|Indie|Massively Multiplayer|RPG|Simulation|Strategy|Free To Play
+232090,Killing Floor 2,2016-11-18,False,29.99,5,True,True,Action
+221910,The Stanley Parable,2013-10-17,False,14.99,0,False,False,Adventure|Indie
+1643320,S.T.A.L.K.E.R. 2: Heart of Chornobyl,2024-11-20,False,59.99,3,False,True,Action|Adventure|RPG
+495420,State of Decay 2: Juggernaut Edition,2020-03-13,False,29.99,1,True,False,Action|RPG|Simulation
+1184370,Pathfinder: Wrath of the Righteous - Enhanced Edition,2021-09-02,False,49.99,14,False,False,Action|Adventure|Indie|RPG|Strategy
+2680010,The First Berserker: Khazan,2025-03-27,False,59.99,2,False,False,Action|Adventure|RPG
+513710,SCUM,2025-06-17,False,44.99,20,True,False,Action|Adventure|Indie|Massively Multiplayer
+1313140,Cult of the Lamb,2022-08-11,False,24.99,7,True,False,Action|Adventure|Indie|Strategy
+433340,Slime Rancher,2017-08-01,False,19.99,5,False,False,Action|Adventure|Indie|Simulation
+236110,Dungeon Defenders II,2017-06-20,True,0.0,6,True,False,Action|Indie|RPG|Strategy|Free To Play
+204450,Call of Juarez: Gunslinger,2013-05-22,False,14.99,0,False,False,Action
+346900,AdVenture Capitalist,2015-03-30,True,0.0,1,False,False,Casual|Indie|Free To Play
+858820,Tribes of Midgard,2021-07-27,False,19.99,3,True,False,Action|Adventure|Indie|RPG
+364360,Total War: WARHAMMER,2016-05-24,False,59.99,14,True,True,Action|Strategy
+952060,Resident Evil 3,2020-04-02,False,39.99,5,True,False,Action
+993090,Lossless Scaling,2018-12-28,False,6.99,0,False,False,Utilities
+337000,Deus Ex: Mankind Divided,2016-08-23,False,29.99,5,False,False,Action|RPG
+254700,Resident Evil 4 (2005),2014-02-27,False,19.99,0,False,False,Action|Adventure
+1888160,ARMORED CORE™ VI FIRES OF RUBICON™,2023-08-24,False,59.99,0,True,False,Action
+391720,Layers of Fear (2016),2016-02-15,False,19.99,2,False,False,Adventure|Indie
+427730,Who's Your Daddy?!,2016-05-13,False,9.99,1,True,False,Action|Casual|Indie
+967050,Pacify,2019-02-22,False,4.99,0,True,False,Action|Adventure|Casual|Indie|Strategy
+212070,Star Conflict,2013-02-27,True,0.0,0,True,False,Action|Adventure|Massively Multiplayer|RPG|Simulation|Free To Play
+1217060,Gunfire Reborn,2021-11-17,False,19.99,5,True,False,Action|Adventure|Indie|RPG
+287700,METAL GEAR SOLID V: THE PHANTOM PAIN,2015-09-01,False,29.99,13,True,False,Action|Adventure
+391460,WARMODE,2019-09-13,True,0.0,0,True,False,Action|Free To Play
+635260,CarX Drift Racing Online,2017-11-17,False,16.99,31,True,True,Action|Casual|Massively Multiplayer|Racing|Simulation|Sports
+2215430,Ghost of Tsushima DIRECTOR'S CUT,2024-05-16,False,59.99,1,True,False,Action|Adventure
+823130,Totally Accurate Battlegrounds,2018-06-05,True,0.0,0,True,False,Action|Indie|Free To Play
+460950,Katana ZERO,2019-04-18,False,14.99,1,False,False,Action|Indie
+779340,Total War: THREE KINGDOMS,2019-05-23,False,39.99,12,True,False,Action|Strategy
+1637320,Dome Keeper,2022-09-27,False,17.99,4,True,True,Action|Adventure|Indie|Simulation
+388410,Darksiders II Deathinitive Edition,2015-11-05,False,29.99,1,False,False,Action|Adventure|RPG
+2051620,Enlisted,2024-07-16,True,0.0,13,True,False,Action|Massively Multiplayer|Free To Play
+454650,DRAGON BALL XENOVERSE 2,2016-10-27,False,19.99,31,True,False,Action|Adventure|Casual|Massively Multiplayer
+360430,Mafia III: Definitive Edition,2020-05-19,False,29.99,0,False,False,Action|Adventure
+505460,Foxhole,2022-09-28,False,29.99,1,True,False,Action|Indie|Massively Multiplayer|RPG|Strategy
+470220,UNO,2017-01-03,False,9.99,14,True,False,Casual
+493340,Planet Coaster,2016-11-17,False,44.99,11,False,True,Action|Adventure|Casual|Simulation|Strategy
+9900,Star Trek Online,2012-01-31,True,0.0,0,True,False,Massively Multiplayer|RPG|Free To Play
+1248130,Farming Simulator 22,2021-11-21,False,19.99,23,True,False,Simulation
+1466640,Road 96 🛣️,2021-08-16,False,19.96,3,False,False,Action|Adventure|Indie
+1343400,RuneScape ®,2020-10-14,True,0.0,7,True,False,Massively Multiplayer|RPG|Free To Play
+244450,Men of War: Assault Squad 2,2014-05-15,False,29.99,5,True,True,Action|Simulation|Strategy
+788100,Neon Abyss,2020-07-14,False,19.99,4,False,False,Action|Adventure|Indie|RPG
+1824220,Chivalry 2,2022-06-12,False,39.99,2,True,False,Action|Massively Multiplayer
+570940,DARK SOULS™: REMASTERED,2018-05-23,False,39.99,0,True,False,Action
+307690,Sleeping Dogs: Definitive Edition,2014-10-08,False,19.99,0,False,False,Action|Adventure|Racing
+1533390,Gorilla Tag,2023-01-01,False,19.99,0,True,False,Action|Casual
+332950,Dark Deception,2018-09-26,True,0.0,5,False,False,Action|Adventure|Indie|Free To Play
+736590,Operation: Harsh Doorstop,2023-02-15,True,0.0,6,True,True,Action|Casual|Indie|Simulation|Strategy|Free To Play|Early Access
+750920,Shadow of the Tomb Raider: Definitive Edition,2018-09-14,False,39.99,0,False,False,Action|Adventure
+238090,Sniper Elite 3,2014-06-27,False,29.99,13,True,False,Action|Adventure
+330020,Children of Morta,2019-09-03,False,21.99,3,True,False,Action|Adventure|Indie|RPG
+248570,Toribash,2014-05-16,True,0.0,0,True,False,Action|Indie|Strategy|Free To Play
+1509960,PICO PARK,2021-05-07,False,4.99,1,True,False,Action|Casual|Indie
+524220,NieR:Automata™,2017-03-17,False,39.99,8,False,False,Action|RPG
+1029690,Sniper Elite 5,2022-05-25,False,49.99,16,True,False,Action|Adventure
+365450,Hacknet,2015-08-12,False,9.99,3,False,True,Indie|Simulation
+242920,Banished,2014-02-18,False,19.99,0,False,False,Indie|Simulation|Strategy
+2551020,One-armed robber,2023-12-15,True,0.0,0,True,False,Action|Indie|Simulation|Strategy|Free To Play
+787860,Farming Simulator 19,2018-11-19,False,14.99,10,True,False,Simulation
+1262350,SIGNALIS,2022-10-27,False,19.99,0,False,False,Action|Adventure|Indie
+3070070,TCG Card Shop Simulator,2026-09-14,False,19.99,0,False,False,Simulation
+568220,Lobotomy Corporation | Monster Management Simulation,2018-04-09,False,24.99,1,False,False,Indie|Simulation
+394510,HELLDIVERS™ Dive Harder Edition,2015-12-07,False,19.99,14,True,False,Action
+7940,Call of Duty® 4: Modern Warfare® (2007),2007-11-12,False,19.99,0,True,False,Action
+975370,Dwarf Fortress,2022-12-06,False,29.99,2,False,True,Indie|Simulation|Strategy
+738060,Freddy Fazbear's Pizzeria Simulator,2017-12-04,True,0.0,0,False,False,Free To Play|Indie|Simulation
+1659040,HITMAN World of Assassination,2022-01-20,False,29.99,16,False,False,Action|Adventure
+2021910,FPS Chess,2022-07-16,True,0.0,1,True,False,Action|Casual|Strategy|Free To Play
+686060,Mewgenics,2026-02-10,False,29.99,1,False,False,Adventure|Indie|RPG|Simulation|Strategy
+1030830,Mafia II: Definitive Edition,2020-05-19,False,29.99,0,False,False,Action|Adventure
+342200,MechWarrior Online™ Legends,2015-12-10,True,0.0,57,True,False,Action|Massively Multiplayer|Simulation|Strategy|Free To Play
+246420,Kingdom Rush  - Tower Defense,2014-01-06,False,9.99,0,False,False,Strategy
+349040,NARUTO SHIPPUDEN: Ultimate Ninja STORM 4,2016-02-04,False,19.99,6,True,False,Action|Adventure
+409710,BioShock™ Remastered,2016-09-15,False,19.99,0,False,False,Action|RPG
+10180,Call of Duty®: Modern Warfare® 2 (2009),2009-11-11,False,19.99,2,True,False,Action
+2527500,MiSide,2024-12-10,False,14.99,1,False,False,Adventure|Indie|RPG|Simulation
+238010,Deus Ex: Human Revolution - Director's Cut,2013-10-25,False,19.99,0,False,False,Action|RPG
+3830,Psychonauts,2006-10-11,False,9.99,2,False,False,Action
+266840,Age of Mythology: Extended Edition,2014-05-08,False,29.99,1,True,True,Simulation|Strategy
+245170,Skullgirls 2nd Encore,2013-08-22,False,24.99,7,True,False,Action|Indie
+977950,A Dance of Fire and Ice,2019-01-24,False,5.99,3,False,True,Indie
+302510,Ryse: Son of Rome,2014-10-10,False,9.99,0,True,False,Action
+488790,South Park™: The Fractured But Whole™,2017-10-16,False,29.99,6,False,False,RPG
+2515020,FINAL FANTASY XVI,2024-09-17,False,49.99,5,False,False,Action|RPG
+578310,BRAIN / OUT,2017-02-24,True,0.0,0,True,False,Action|Free To Play|Indie|Massively Multiplayer
+648350,Jurassic World Evolution,2018-06-11,False,44.99,8,False,False,Simulation|Strategy
+243470,Watch_Dogs™,2014-05-26,False,19.99,4,True,False,Action|Adventure
+1282100,REMNANT II®,2023-07-25,False,49.99,3,True,False,Action|Adventure|RPG
+629730,Blade and Sorcery,2024-06-17,False,29.99,0,False,False,Action|Adventure|Indie|RPG|Simulation
+1557740,ROUNDS,2021-04-01,False,5.99,0,True,False,Action|Indie
+4700,Total War: MEDIEVAL II – Definitive Edition,2006-11-15,False,19.99,0,True,False,Strategy
+680420,OUTRIDERS,2021-04-01,False,19.99,2,True,False,Action|Adventure|RPG
+2420510,HoloCure - Save the Fans!,2023-08-16,True,0.0,0,False,False,Action|Adventure|Casual|Indie
+485510,Nioh: Complete Edition,2017-11-07,False,49.99,0,True,False,Action|RPG
+412220,DDNet,2020-08-17,True,0.0,0,True,False,Action|Indie|Free To Play
+368500,Assassin's Creed® Syndicate,2015-11-18,False,29.99,9,False,False,Action|Adventure
+312520,Rain World,2017-03-28,False,24.99,8,True,True,Action|Adventure|Indie
+242860,Verdun,2015-04-28,False,19.99,1,True,False,Action|Indie|Massively Multiplayer|Simulation|Strategy
+2300320,Farming Simulator 25,2024-11-12,False,24.99,15,True,False,Simulation
+554620,Life is Strange: Before the Storm,2017-08-31,False,16.99,5,False,False,Action|Adventure
+314160,Microsoft Flight Simulator X: Steam Edition,2014-12-18,False,24.99,234,True,False,Simulation

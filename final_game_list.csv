@@ -1,0 +1,501 @@
+appid,name,included,status,play_type,top5_tags,genres,release_date,launch_month,has_multiplayer,is_free
+761890,Albion Online,True,included: launch matches release date,MMO,"MMORPG, Free to Play, Open World, Massively Multiplayer, Sandbox",Massively Multiplayer|RPG|Free To Play,2018-05,2018-05,True,True
+582660,Black Desert,True,included: launch matches release date,MMO,"Sandbox, Action RPG, Exploration, MMORPG, War",Action|Adventure|Massively Multiplayer|RPG|Strategy,2017-05,2017-05,True,False
+1254120,Bless Unleashed,True,included: launch matches release date,MMO,"RPG, MMORPG, Free to Play, Open World, Multiplayer",Action|Massively Multiplayer|RPG|Free To Play,2021-08,2021-08,True,True
+1085660,Destiny 2,True,included: launch matches release date,MMO,"Free to Play, Open World, Looter Shooter, Multiplayer, MMORPG",Action|Adventure|Free To Play,2019-10,2019-10,True,True
+1284210,Guild Wars 2®,True,included: launch matches release date,MMO,"MMORPG, Adventure, Free to Play, RPG, Character Customization",Adventure|Massively Multiplayer|RPG|Free To Play,2022-08,2022-08,True,True
+1476970,IdleOn - The Incremental MMO,True,included: counted from Early Access or beta start,MMO,"Idler, Free to Play, Incremental, MMORPG, Multiplayer",Adventure|Casual|Indie|Massively Multiplayer|RPG|Simulation|Strategy|Free To Play,2025-11,2021-04,True,True
+1599340,Lost Ark,True,included: launch matches release date,MMO,"MMORPG, Free to Play, Action RPG, Multiplayer, Hack and Slash",Action|Adventure|Massively Multiplayer|RPG|Free To Play,2022-02,2022-02,True,True
+1056640,Phantasy Star Online 2 New Genesis,True,included: launch matches release date,MMO,"Free to Play, MMORPG, Character Customization, Anime, Multiplayer",Action|Massively Multiplayer|RPG|Free To Play,2020-08,2020-08,True,True
+1343400,RuneScape ®,True,included: launch matches release date,MMO,"Free to Play, MMORPG, Open World, Massively Multiplayer, RPG",Massively Multiplayer|RPG|Free To Play,2020-10,2020-10,True,True
+1286830,STAR WARS™: The Old Republic™,True,included: launch matches release date,MMO,"Free to Play, MMORPG, Multiplayer, Character Customization, Open World",Massively Multiplayer|RPG|Free To Play,2020-07,2020-07,True,True
+306130,The Elder Scrolls® Online,True,included: counted from Early Access or beta start,MMO,"RPG, MMORPG, Open World, Fantasy, Adventure",Action|Adventure|Massively Multiplayer|RPG,2017-05,2014-07,True,False
+372000,Tree of Savior (English Ver.),True,included: launch matches release date,MMO,"MMORPG, Anime, RPG, Massively Multiplayer, Fantasy",Massively Multiplayer|RPG|Free To Play,2016-03,2016-03,True,True
+304050,Trove,True,included: launch matches release date,MMO,"Free to Play, MMORPG, Voxel, Sandbox, Open World",Action|Adventure|Casual|Massively Multiplayer|RPG|Free To Play,2015-07,2015-07,True,True
+1222700,A Way Out,True,included: launch matches release date,co-op & party,"Online Co-Op, Co-op, Split Screen, Story Rich, Local Co-Op",Action|Adventure|Indie,2020-06,2020-06,True,False
+563560,Alien Swarm: Reactive Drop,True,included: launch matches release date,co-op & party,"Twin Stick Shooter, PvE, Co-op, Top-Down Shooter, Class-Based",Action|Free To Play,2017-04,2017-04,True,True
+289650,Assassin's Creed® Unity,True,included: launch matches release date,co-op & party,"Open World, Assassins, Parkour, Co-op, Stealth",Action|Adventure,2014-11,2014-11,True,False
+238460,BattleBlock Theater®,True,included: launch matches release date,co-op & party,"Co-op, Platformer, Funny, Comedy, Level Editor",Action|Adventure|Casual|Indie,2014-05,2014-05,True,False
+274190,Broforce,True,included: counted from Early Access or beta start,co-op & party,"Action, Pixel Graphics, Co-op, 2D, Local Co-Op",Action|Adventure|Casual|Indie,2015-10,2014-04,True,False
+1942280,Brotato,True,included: counted from Early Access or beta start,co-op & party,"Rogue-like, Singleplayer, Bullet Hell, Action Roguelike, Local Co-Op",Action|Casual|Indie|RPG,2023-06,2022-10,True,False
+678960,CODE VEIN,True,included: launch matches release date,co-op & party,"Souls-like, Anime, Character Customization, Action RPG, Co-op",Action|RPG,2019-09,2019-10,True,False
+330020,Children of Morta,True,included: launch matches release date,co-op & party,"Multiplayer, Rogue-like, Pixel Graphics, Online Co-Op, Hack and Slash",Action|Adventure|Indie|RPG,2019-09,2019-09,True,False
+268910,Cuphead,True,included: launch matches release date,co-op & party,"Difficult, Co-op, Cartoon, Platformer, Local Co-Op",Action|Indie,2017-09,2017-09,True,False
+412220,DDNet,True,included: launch matches release date,co-op & party,"Difficult, Online Co-Op, Free to Play, Precision Platformer, 2D Platformer",Action|Indie|Free To Play,2020-08,2020-08,True,True
+1274570,DEVOUR,True,included: launch matches release date,co-op & party,"Horror, Online Co-Op, Multiplayer, Survival Horror, Sexual Content",Indie,2021-01,2021-02,True,False
+381210,Dead by Daylight,True,included: launch matches release date,co-op & party,"Horror, Multiplayer, Survival Horror, Gore, Online Co-Op",Action,2016-06,2016-06,True,False
+239140,Dying Light,True,included: launch matches release date,co-op & party,"Zombies, Survival Horror, Horror, Online Co-Op, Open World",Action|Adventure|RPG,2015-01,2015-02,True,False
+534380,Dying Light 2 Stay Human: Reloaded Edition,True,included: launch matches release date,co-op & party,"Open World, Co-op, Zombies, Parkour, Multiplayer",Action|Adventure|RPG,2022-02,2022-02,True,False
+1943950,Escape the Backrooms,True,included: counted from Early Access or beta start,co-op & party,"Horror, Multiplayer, Online Co-Op, Psychological Horror, Co-op",Action|Indie,2025-10,2022-08,True,False
+285900,Gang Beasts,True,included: counted from Early Access or beta start,co-op & party,"Multiplayer, Funny, Co-op, Action, Physics",Action|Adventure|Casual|Indie|Simulation,2017-12,2014-09,True,False
+394510,HELLDIVERS™ Dive Harder Edition,True,included: launch matches release date,co-op & party,"Online Co-Op, Co-op, Top-Down Shooter, Twin Stick Shooter, Local Co-Op",Action,2015-12,2015-12,True,False
+477160,Human Fall Flat,True,included: launch matches release date,co-op & party,"Co-op, Funny, Puzzle, Multiplayer, Physics",Adventure|Casual|Indie|Simulation,2016-07,2016-07,True,False
+1426210,It Takes Two,True,included: launch matches release date,co-op & party,"Co-op, Multiplayer, Split Screen, Local Co-Op, Online Co-Op",Action|Adventure,2021-03,2021-03,True,False
+1966720,Lethal Company,True,included: launch matches release date,co-op & party,"Online Co-Op, Horror, First-Person, Co-op, Survival Horror",Action|Adventure|Indie|Early Access,2023-10,2023-10,True,False
+1446780,MONSTER HUNTER RISE,True,included: launch matches release date,co-op & party,"Action, Hunting, Online Co-Op, RPG, Character Customization",Action,2022-01,2022-01,True,False
+582010,Monster Hunter: World,True,included: launch matches release date,co-op & party,"Co-op, Multiplayer, Action, Open World, RPG",Action,2018-08,2018-08,True,False
+2551020,One-armed robber,True,included: launch matches release date,co-op & party,"Free to Play, Multiplayer, Co-op, Heist, Action",Action|Indie|Simulation|Strategy|Free To Play,2023-12,2023-12,True,True
+728880,Overcooked! 2,True,included: launch matches release date,co-op & party,"Multiplayer, Online Co-Op, Local Co-Op, Co-op, Cooking",Action|Casual|Indie,2018-08,2018-08,True,False
+1509960,PICO PARK,True,included: launch matches release date,co-op & party,"Multiplayer, Online Co-Op, Co-op, Puzzle-Platformer, Local Co-Op",Action|Casual|Indie,2021-05,2021-07,True,False
+967050,Pacify,True,included: launch matches release date,co-op & party,"Horror, Online Co-Op, Multiplayer, Co-op, Psychological Horror",Action|Adventure|Casual|Indie|Strategy,2019-02,2019-02,True,False
+1260320,Party Animals,True,included: launch matches release date,co-op & party,"Multiplayer, Funny, Casual, Cute, Party Game",Action|Casual|Indie,2023-09,2023-09,True,False
+739630,Phasmophobia,True,included: launch matches release date,co-op & party,"Horror, Online Co-Op, Multiplayer, Psychological Horror, Co-op",Action|Indie|Early Access,2020-09,2020-10,True,False
+880940,Pummel Party,True,included: launch matches release date,co-op & party,"Multiplayer, Funny, 4 Player Local, Online Co-Op, Party Game",Action|Casual|Indie,2018-09,2018-09,True,False
+617290,Remnant: From the Ashes,True,included: launch matches release date,co-op & party,"Souls-like, Action, Co-op, RPG, Adventure",Action|Adventure|RPG,2019-08,2019-08,True,False
+700330,SCP: Secret Laboratory,True,included: launch matches release date,co-op & party,"Free to Play, Multiplayer, Horror, Co-op, First-Person",Action|Casual|Indie|RPG|Free To Play,2017-12,2017-12,True,True
+1172620,Sea of Thieves: 2026 Edition,True,included: launch matches release date,co-op & party,"Multiplayer, Open World, Adventure, Pirates, Co-op",Action|Adventure,2020-06,2020-06,True,False
+238090,Sniper Elite 3,True,included: launch matches release date,co-op & party,"Sniper, Action, Stealth, Multiplayer, Co-op",Action|Adventure,2014-06,2014-06,True,False
+1029690,Sniper Elite 5,True,included: launch matches release date,co-op & party,"Singleplayer, Sniper, Co-op, Multiplayer, Stealth",Action|Adventure,2022-05,2022-06,True,False
+1304930,The Outlast Trials,True,included: counted from Early Access or beta start,co-op & party,"Horror, Multiplayer, Co-op, Survival Horror, Psychological Horror",Action|Adventure|Indie,2024-03,2023-05,True,False
+386940,Ultimate Chicken Horse,True,included: launch matches release date,co-op & party,"Multiplayer, Party, Local Co-Op, Funny, Platformer",Action|Casual|Indie,2016-03,2016-04,True,False
+552500,Warhammer: Vermintide 2,True,included: launch matches release date,co-op & party,"Co-op, Dark Fantasy, Hack and Slash, Multiplayer, Online Co-Op",Action|Indie|RPG,2018-03,2018-02,True,False
+1172470,Apex Legends™,True,included: launch matches release date,competitive multiplayer,"Free to Play, Multiplayer, Battle Royale, FPS, Shooter",Action|Adventure|Free To Play,2020-11,2020-11,True,True
+504370,Battlerite,True,included: counted from Early Access or beta start,competitive multiplayer,"PvP, Multiplayer, MOBA, Competitive, Free to Play",Action|Free To Play,2017-11,2016-09,True,True
+291550,Brawlhalla,True,included: counted from Early Access or beta start,competitive multiplayer,"Free to Play, Multiplayer, Fighting, 2D Fighter, 2D Platformer",Action|Indie|Free To Play,2017-10,2014-12,True,True
+884660,CRSED: Cuisine Royale,True,included: launch matches release date,competitive multiplayer,"Battle Royale, Free to Play, Multiplayer, Open World, Survival",Action|Massively Multiplayer|Free To Play,2018-06,2018-06,True,True
+918570,Century: Age of Ashes,True,included: launch matches release date,competitive multiplayer,"Free to Play, Dragons, Multiplayer, Action, Team-Based",Action|Indie|Racing|Free To Play,2021-12,2021-12,True,True
+1782210,Crab Game,True,included: launch matches release date,competitive multiplayer,"Psychological Horror, Multiplayer, Free to Play, Battle Royale, PvP",Action|Casual|Free To Play|Indie|Racing,2021-10,2021-11,True,True
+678950,DRAGON BALL FighterZ,True,included: launch matches release date,competitive multiplayer,"Fighting, Anime, Action, 2D Fighter, Multiplayer",Action,2018-01,2018-01,True,False
+454650,DRAGON BALL XENOVERSE 2,True,included: launch matches release date,competitive multiplayer,"Anime, Fighting, Character Customization, Action, Multiplayer",Action|Adventure|Casual|Massively Multiplayer,2016-10,2016-11,True,False
+333930,Dirty Bomb®,True,included: launch matches release date,competitive multiplayer,"Hero Shooter, Free to Play, FPS, Multiplayer, Shooter",Action|Free To Play,2015-06,2015-01,True,True
+1049590,Eternal Return,True,included: counted from Early Access or beta start,competitive multiplayer,"Free to Play, Sexual Content, Anime, MOBA, PvP",,2023-07,2020-10,True,True
+304390,FOR HONOR™,True,included: launch matches release date,competitive multiplayer,"Medieval, Swordplay, Action, Multiplayer, Fighting",Action,2017-02,2017-02,True,False
+2021910,FPS Chess,True,included: launch matches release date,competitive multiplayer,"FPS, PvP, Free to Play, Multiplayer, Shooter",Action|Casual|Strategy|Free To Play,2022-07,2022-07,True,True
+265630,Fistful of Frags,True,included: launch matches release date,competitive multiplayer,"PvP, Arena Shooter, FPS, PvE, Western",Action|Indie|Free To Play,2014-05,2014-05,True,True
+594650,Hunt: Showdown 1896,True,included: counted from Early Access or beta start,competitive multiplayer,"Multiplayer, FPS, PvP, Team-Based, Open World",Action,2019-08,2018-02,True,False
+307780,Mortal Kombat X,True,included: launch matches release date,competitive multiplayer,"Fighting, Gore, Action, Multiplayer, Violent",Action,2015-04,2015-04,True,False
+976310,Mortal Kombat 11,True,included: launch matches release date,competitive multiplayer,"Fighting, Gore, Multiplayer, Violent, Action",Action,2019-04,2019-04,True,False
+1203220,NARAKA: BLADEPOINT,True,included: launch matches release date,competitive multiplayer,"Battle Royale, Multiplayer, Martial Arts, PvP, Action",Action|Adventure|Massively Multiplayer|Free To Play,2021-08,2021-08,True,True
+349040,NARUTO SHIPPUDEN: Ultimate Ninja STORM 4,True,included: launch matches release date,competitive multiplayer,"Anime, Fighting, Action, Multiplayer, Ninja",Action|Adventure,2016-02,2016-02,True,False
+578080,PUBG: BATTLEGROUNDS,True,included: counted from Early Access or beta start,competitive multiplayer,"Survival, Shooter, Battle Royale, Multiplayer, FPS",Action|Adventure|Massively Multiplayer|Free To Play,2017-12,2017-03,True,True
+444090,Paladins®,True,included: counted from Early Access or beta start,competitive multiplayer,"Hero Shooter, Free to Play, Multiplayer, FPS, Shooter",Action|Adventure|Massively Multiplayer|Strategy|Free To Play,2018-05,2016-09,True,True
+1557740,ROUNDS,True,included: launch matches release date,competitive multiplayer,"Multiplayer, Fighting, Local Multiplayer, 2D Fighter, Deckbuilding",Action|Indie,2021-04,2021-04,True,False
+386360,SMITE®,True,included: launch matches release date,competitive multiplayer,"Free to Play, MOBA, Multiplayer, Action, Third Person",Action|Adventure|Casual|Indie|Massively Multiplayer|RPG|Simulation|Strategy|Free To Play,2015-09,2015-09,True,True
+245170,Skullgirls 2nd Encore,True,included: launch matches release date,competitive multiplayer,"Fighting, 2D Fighter, Indie, Hand-drawn, Female Protagonist",Action|Indie,2013-08,2013-08,True,False
+207140,SpeedRunners,True,included: counted from Early Access or beta start,competitive multiplayer,"Multiplayer, Racing, Local Multiplayer, Indie, Competitive",Action|Casual|Indie|Racing|Sports,2016-04,2013-11,True,False
+677620,Splitgate,True,included: launch matches release date,competitive multiplayer,"Free to Play, FPS, Multiplayer, Arena Shooter, Shooter",Action|Free To Play|Indie,2019-05,2019-05,True,True
+393380,Squad,True,included: counted from Early Access or beta start,competitive multiplayer,"Military, Realistic, FPS, Multiplayer, PvP",Action|Indie|Massively Multiplayer|Strategy,2020-09,2015-12,True,False
+674940,Stick Fight: The Game,True,included: launch matches release date,competitive multiplayer,"Multiplayer, Funny, Fighting, Local Multiplayer, Action",Action|Casual|Indie,2017-09,2017-09,True,False
+1364780,Street Fighter™ 6,True,included: launch matches release date,competitive multiplayer,"2D Fighter, Fighting, Arcade, Character Customization, Multiplayer",Action|Adventure,2023-06,2023-06,True,False
+1677740,Stumble Guys,True,included: launch matches release date,competitive multiplayer,"Free to Play, Battle Royale, Multiplayer, Online Co-Op, Funny",Action|Casual|Indie|Massively Multiplayer|Racing|Free To Play,2021-10,2021-11,True,True
+389730,TEKKEN 7,True,included: launch matches release date,competitive multiplayer,"Fighting, Action, Multiplayer, Competitive, Arcade",Action|Sports,2017-06,2017-06,True,False
+359550,Tom Clancy's Rainbow Six Siege,True,included: launch matches release date,competitive multiplayer,"FPS, PvP, Multiplayer, Shooter, Tactical",Action|Free To Play,2015-12,2015-12,True,True
+248570,Toribash,True,included: launch matches release date,competitive multiplayer,"Free to Play, 3D Fighter, Fighting, Gore, Physics",Action|Indie|Strategy|Free To Play,2014-05,2014-05,True,True
+242860,Verdun,True,included: counted from Early Access or beta start,competitive multiplayer,"Shooter, Co-op, PvP, Massively Multiplayer, World War I",Action|Indie|Massively Multiplayer|Simulation|Strategy,2015-04,2013-12,True,False
+767560,War Robots,True,included: launch matches release date,competitive multiplayer,"Robots, Mechs, Free to Play, PvP, Multiplayer",Action|Free To Play,2018-04,2018-04,True,True
+1407200,World of Tanks,True,included: launch matches release date,competitive multiplayer,"Tanks, Vehicular Combat, PvP, Multiplayer, Tactical",Action|Massively Multiplayer|Simulation|Free To Play,2021-04,2021-05,True,True
+433850,Z1 Battle Royale,True,included: counted from Early Access or beta start,competitive multiplayer,"Survival, Massively Multiplayer, Multiplayer, Open World, Battle Royale",Action|Adventure|Free To Play|Massively Multiplayer,2018-02,2016-02,True,True
+1888160,ARMORED CORE™ VI FIRES OF RUBICON™,True,included: launch matches release date,other,"Mechs, Character Customization, Action, Robots, Third Person",Action,2023-08,2023-08,True,False
+620980,Beat Saber,True,included: counted from Early Access or beta start,other,"VR, Rhythm, Music, Moddable, Fast-Paced",Indie,2019-05,2018-05,True,False
+504230,Celeste,True,included: launch matches release date,other,"Precision Platformer, Difficult, Pixel Graphics, Great Soundtrack, Indie",Action|Adventure|Indie,2018-01,2018-01,False,False
+219640,Chivalry: Medieval Warfare,True,included: launch matches release date,other,"Medieval, Multiplayer, Action, Gore, First-Person",Action|Indie,2012-10,2012-10,True,False
+363970,Clicker Heroes,True,included: launch matches release date,other,"Incremental, Idler, Casual, 2D, Free to Play",Adventure|Casual|Indie|RPG|Simulation|Strategy|Free To Play,2015-05,2015-05,False,True
+386180,Crossout Remastered,True,included: counted from Early Access or beta start,other,"Vehicular Combat, Action, Multiplayer, Third Person, Gun Customization",Action|Adventure|Massively Multiplayer|Racing|Free To Play,2017-07,2016-08,True,True
+322170,Geometry Dash,True,included: launch matches release date,other,"Difficult, Music, Level Editor, Great Soundtrack, 2D",Action|Indie,2014-12,2014-12,False,False
+1289310,Helltaker,True,included: launch matches release date,other,"Free to Play, Puzzle, Cute, Demons, Indie",Adventure|Free To Play|Indie,2020-05,2020-05,False,True
+219150,Hotline Miami,True,included: launch matches release date,other,"Great Soundtrack, Violent, Action, Indie, Pixel Graphics",Action|Indie,2012-10,2012-10,False,False
+274170,Hotline Miami 2: Wrong Number,True,included: launch matches release date,other,"Great Soundtrack, Gore, Pixel Graphics, Violent, Action",Action|Indie,2015-03,2015-03,False,False
+844870,KurtzPel,True,included: launch matches release date,other,"Anime, Free to Play, Character Customization, Multiplayer, Action",Action|Free To Play|Early Access,2019-04,2019-05,True,True
+629760,MORDHAU,True,included: launch matches release date,other,"Medieval, Multiplayer, First-Person, Gore, Swordplay",Action|Indie,2019-04,2019-05,True,False
+489520,Minion Masters,True,included: counted from Early Access or beta start,other,"PvE, Trading Card Game, Stylized, Turn-Based Tactics, Free to Play",Action|Adventure|Indie|RPG|Strategy|Free To Play,2019-05,2016-12,True,True
+1520470,Soul Dossier,True,included: launch matches release date,other,"Sexual Content, Free to Play, Hentai, Multiplayer, 3D",Action|Adventure|Massively Multiplayer|RPG|Strategy|Free To Play,2021-03,2021-04,True,True
+312990,The Expendabros,True,included: launch matches release date,other,"Free to Play, Action, Pixel Graphics, 2D, Multiplayer",Action|Adventure|Indie|Free To Play,2014-08,2014-08,True,True
+221910,The Stanley Parable,True,included: launch matches release date,other,"Comedy, Indie, Walking Simulator, First-Person, Psychological",Adventure|Indie,2013-10,2013-10,False,False
+823130,Totally Accurate Battlegrounds,True,included: launch matches release date,other,"Multiplayer, Physics, Character Customization, Indie, Massively Multiplayer",Action|Indie|Free To Play,2018-06,2018-06,True,True
+335240,Transformice,True,included: launch matches release date,other,"Free to Play, Multiplayer, Massively Multiplayer, Funny, 2D",Free To Play|Indie|Massively Multiplayer,2015-01,2015-01,True,True
+502500,ACE COMBAT™ 7: SKIES UNKNOWN,True,included: launch matches release date,shooter,"Flight, Military, War, Arcade, Shooter",Action|Simulation,2019-01,2019-02,True,False
+302830,BLOCKADE 3D,True,included: launch matches release date,shooter,"Free to Play, Shooter, Multiplayer, FPS, Action",Action|Free To Play|Early Access,2014-12,2014-12,True,True
+578310,BRAIN / OUT,True,included: launch matches release date,shooter,"Free to Play, 2D, Shooter, Multiplayer, Pixel Graphics",Action|Free To Play|Indie|Massively Multiplayer,2017-02,2017-02,True,True
+671860,BattleBit Remastered,True,included: launch matches release date,shooter,"FPS, Multiplayer, Shooter, Military, Destruction",Action|Massively Multiplayer|Early Access,2023-06,2023-06,True,False
+1238840,Battlefield™ 1,True,included: launch matches release date,shooter,"FPS, Multiplayer, World War I, Singleplayer, War",Action|Massively Multiplayer,2020-06,2020-06,True,False
+1517290,Battlefield™ 2042,True,included: launch matches release date,shooter,"FPS, Multiplayer, Shooter, Military, Singleplayer",Action|Adventure|Casual,2021-11,2021-11,True,False
+1238810,Battlefield™ V,True,included: launch matches release date,shooter,"FPS, Multiplayer, World War II, Singleplayer, Shooter",Action,2020-10,2020-06,True,False
+8870,BioShock Infinite,True,included: launch matches release date,shooter,"Action, Shooter, First-Person, FPS, Singleplayer",Action,2013-03,2013-03,False,False
+409710,BioShock™ Remastered,True,included: launch matches release date,shooter,"FPS, Story Rich, Atmospheric, Horror, Singleplayer",Action|RPG,2016-09,2016-09,False,False
+362890,Black Mesa,True,included: counted from Early Access or beta start,shooter,"FPS, Remake, Action, Sci-fi, First-Person",Action|Adventure|Indie,2020-03,2015-05,True,False
+550650,Black Squad,True,included: counted from Early Access or beta start,shooter,"Free to Play, FPS, Shooter, Multiplayer, Action",Action|Free To Play,2019-06,2017-07,True,True
+397540,Borderlands 3,True,included: launch matches release date,shooter,"RPG, Looter Shooter, Multiplayer, FPS, Online Co-Op",Action|RPG,2020-03,2020-03,True,False
+261640,Borderlands: The Pre-Sequel,True,included: launch matches release date,shooter,"Co-op, FPS, Action, Comedy, Loot",Action|RPG,2014-10,2014-10,True,False
+311210,Call of Duty®: Black Ops III,True,included: launch matches release date,shooter,"Multiplayer, Zombies, FPS, Shooter, Action",Action|Adventure,2015-11,2015-11,True,False
+204450,Call of Juarez: Gunslinger,True,included: launch matches release date,shooter,"Western, FPS, Action, Singleplayer, Shooter",Action,2013-05,2013-05,False,False
+355180,Codename CURE,True,included: counted from Early Access or beta start,shooter,"Zombies, Shooter, Free to Play, Survival Horror, Co-op",Action|Free To Play,2017-10,2015-07,True,True
+379720,DOOM,True,included: launch matches release date,shooter,"FPS, Gore, Action, Shooter, Great Soundtrack",Action,2016-05,2016-05,True,False
+782330,DOOM Eternal,True,included: launch matches release date,shooter,"Gore, FPS, Action, Great Soundtrack, Fast-Paced",Action,2020-03,2020-03,True,False
+548430,Deep Rock Galactic,True,included: counted from Early Access or beta start,shooter,"Dwarves, Co-op, PvE, FPS, Procedural Generation",Action,2020-05,2018-03,True,False
+238010,Deus Ex: Human Revolution - Director's Cut,True,included: launch matches release date,shooter,"Cyberpunk, Stealth, RPG, Sci-fi, FPS",Action|RPG,2013-10,2013-10,False,False
+220240,Far Cry 3,True,included: launch matches release date,shooter,"Open World, FPS, Action, Adventure, Multiplayer",Action|Adventure,2012-12,2012-12,True,False
+298110,Far Cry® 4,True,included: launch matches release date,shooter,"Open World, Action, FPS, Co-op, Multiplayer",Action|Adventure,2014-11,2014-11,True,False
+552520,Far Cry® 5,True,included: launch matches release date,shooter,"Open World, Action-Adventure, Co-op, Multiplayer, FPS",Action|Adventure,2018-03,2018-04,True,False
+1217060,Gunfire Reborn,True,included: counted from Early Access or beta start,shooter,"Rogue-lite, Rogue-like, FPS, Online Co-Op, Co-op",Action|Adventure|Indie|RPG,2021-11,2020-05,True,False
+546560,Half-Life: Alyx,True,included: launch matches release date,shooter,"VR, FPS, Story Rich, Horror, Female Protagonist",Action|Adventure,2020-03,2020-03,False,False
+1240440,Halo Infinite,True,included: launch matches release date,shooter,"Free to Play, Multiplayer, FPS, Singleplayer, Shooter",Action|Free To Play,2021-11,2021-11,True,True
+976730,Halo: The Master Chief Collection,True,included: launch matches release date,shooter,"Great Soundtrack, FPS, Classic, Multiplayer, Story Rich",Action,2019-12,2019-12,True,False
+686810,Hell Let Loose,True,included: counted from Early Access or beta start,shooter,"Shooter, Realistic, World War II, Multiplayer, Singleplayer",Action|Indie|Massively Multiplayer|Simulation|Strategy,2021-07,2019-06,True,False
+222880,Insurgency,True,included: counted from Early Access or beta start,shooter,"FPS, Realistic, Tactical, Multiplayer, Shooter",Action|Indie|Strategy,2014-01,2013-05,True,False
+581320,Insurgency: Sandstorm,True,included: launch matches release date,shooter,"FPS, Realistic, Shooter, Military, Tactical",Action,2018-12,2018-12,True,False
+225540,Just Cause™ 3,True,included: launch matches release date,shooter,"Open World, Action, Destruction, Multiplayer, Third-Person Shooter",Action|Adventure,2015-11,2015-12,False,False
+232090,Killing Floor 2,True,included: counted from Early Access or beta start,shooter,"Gore, Zombies, Multiplayer, Online Co-Op, FPS",Action,2016-11,2015-04,True,False
+286690,METRO 2033 Redux,True,included: launch matches release date,shooter,"Post-apocalyptic, FPS, Atmospheric, Story Rich, Horror",Action,2014-08,2014-09,False,False
+287390,METRO Last Light Redux,True,included: launch matches release date,shooter,"Post-apocalyptic, FPS, Atmospheric, Action, Story Rich",Action,2014-08,2014-09,False,False
+342200,MechWarrior Online™ Legends,True,included: launch matches release date,shooter,"Free to Play, Mechs, Multiplayer, Shooter, Action",Action|Massively Multiplayer|Simulation|Strategy|Free To Play,2015-12,2015-12,True,True
+412020,Metro Exodus,True,included: counted from Early Access or beta start,shooter,"Post-apocalyptic, FPS, Singleplayer, Open World, Story Rich",Action,2020-02,2019-02,False,False
+680420,OUTRIDERS,True,included: launch matches release date,shooter,"Looter Shooter, RPG, Co-op, Third-Person Shooter, Action",Action|Adventure|RPG,2021-04,2021-04,True,False
+736590,Operation: Harsh Doorstop,True,included: launch matches release date,shooter,"Free to Play, Military, Realistic, FPS, Multiplayer",Action|Casual|Indie|Simulation|Strategy|Free To Play|Early Access,2023-02,2023-02,True,True
+218620,PAYDAY 2,True,included: launch matches release date,shooter,"Co-op, Action, FPS, Heist, Multiplayer",Action|RPG,2013-08,2013-08,True,False
+218230,PlanetSide 2,True,included: launch matches release date,shooter,"Free to Play, FPS, Massively Multiplayer, Shooter, Action",Action|Massively Multiplayer|Free To Play,2012-11,2012-11,True,True
+1282100,REMNANT II®,True,included: launch matches release date,shooter,"Souls-like, Co-op, Action, Third-Person Shooter, Adventure",Action|Adventure|RPG,2023-07,2023-08,True,False
+1144200,Ready or Not,True,included: counted from Early Access or beta start,shooter,"Tactical, Realistic, FPS, Shooter, Multiplayer",Action|Adventure|Indie,2023-12,2021-12,True,False
+2050650,Resident Evil 4,True,included: launch matches release date,shooter,"Horror, Action, Survival Horror, Third-Person Shooter, Singleplayer",Action|Adventure,2023-03,2023-04,False,False
+221040,Resident Evil 6,True,included: launch matches release date,shooter,"Action, Zombies, Co-op, Third-Person Shooter, Horror",Action|Adventure,2013-03,2013-03,True,False
+418460,Rising Storm 2: Vietnam,True,included: launch matches release date,shooter,"FPS, Wargame, Military, Cold War, Massively Multiplayer",Action|Massively Multiplayer|Simulation|Strategy,2017-05,2017-06,True,False
+632360,Risk of Rain 2,True,included: counted from Early Access or beta start,shooter,"Third-Person Shooter, Action Roguelike, Multiplayer, Co-op, Rogue-like",Action|Indie,2020-08,2019-04,True,False
+1237950,STAR WARS™ Battlefront™ II,True,included: launch matches release date,shooter,"Multiplayer, Shooter, Singleplayer, Space, Third-Person Shooter",Action|Adventure,2020-06,2020-06,True,False
+206420,Saints Row IV: Re-Elected,True,included: launch matches release date,shooter,"Open World, Action, Comedy, Co-op, Third-Person Shooter",Action|Adventure,2013-08,2013-08,True,False
+233130,Shadow Warrior,True,included: launch matches release date,shooter,"Action, FPS, Gore, Swordplay, Comedy",Action|Adventure,2013-09,2013-09,False,False
+312660,Sniper Elite 4,True,included: launch matches release date,shooter,"Sniper, Action, Multiplayer, Shooter, War",Action|Adventure,2017-02,2017-02,True,False
+1180380,Stay Out,True,included: launch matches release date,shooter,"Early Access, Free to Play, Shooter, Multiplayer, Open World",Action|Indie|Massively Multiplayer|RPG|Free To Play|Early Access,2019-11,2019-12,True,True
+225840,Sven Co-op,True,included: launch matches release date,shooter,"Co-op, FPS, Online Co-Op, Shooter, 1990's",Action|Casual|Indie|Free To Play,2016-01,2016-01,True,True
+1237970,Titanfall® 2,True,included: launch matches release date,shooter,"FPS, Mechs, Multiplayer, Shooter, Singleplayer",Action,2020-06,2020-06,True,False
+460930,Tom Clancy's Ghost Recon® Wildlands,True,included: launch matches release date,shooter,"Open World, Shooter, Multiplayer, Singleplayer, Co-op",Action|Adventure,2017-03,2017-03,True,False
+365590,Tom Clancy’s The Division™,True,included: launch matches release date,shooter,"Open World, Looter Shooter, Multiplayer, Third-Person Shooter, Action",Action|Adventure|RPG,2016-03,2016-03,True,False
+1229490,ULTRAKILL,True,included: launch matches release date,shooter,"Fast-Paced, Gore, FPS, Boomer Shooter, Character Action Game",Action|Indie|Early Access,2020-09,2020-09,False,False
+230410,Warframe,True,included: launch matches release date,shooter,"Free to Play, Looter Shooter, Action RPG, Third-Person Shooter, Action",Action|RPG|Free To Play,2013-03,2013-03,True,True
+1361210,"Warhammer 40,000: Darktide",True,included: launch matches release date,shooter,"Co-op, PvE, FPS, Class-Based, Combat",Action|Adventure|RPG,2022-11,2022-11,True,False
+1056960,Wolfenstein: Youngblood,True,included: launch matches release date,shooter,"Action, Co-op, FPS, Female Protagonist, Singleplayer",Action,2019-07,2019-07,True,False
+444200,World of Tanks Blitz,True,included: launch matches release date,shooter,"Tanks, Free to Play, Shooter, Action, FPS",Action|Massively Multiplayer|Simulation|Strategy|Free To Play,2016-11,2016-10,True,True
+346900,AdVenture Capitalist,True,included: launch matches release date,simulation & strategy,"Idler, Incremental, Automation, Capitalism, Economy",Casual|Indie|Free To Play,2015-03,2015-04,False,True
+221380,Age of Empires II (Retired),True,included: launch matches release date,simulation & strategy,"Strategy, RTS, Medieval, Multiplayer, Classic",Strategy,2013-04,2013-04,True,False
+813780,Age of Empires II: Definitive Edition,True,included: launch matches release date,simulation & strategy,"Strategy, RTS, City Builder, Multiplayer, Base-Building",Strategy,2019-11,2019-11,True,False
+1466860,Age of Empires IV: Anniversary Edition,True,included: launch matches release date,simulation & strategy,"Strategy, RTS, Base-Building, War, Multiplayer",Strategy,2021-10,2021-11,True,False
+266840,Age of Mythology: Extended Edition,True,included: launch matches release date,simulation & strategy,"Strategy, Mythology, RTS, Classic, Multiplayer",Simulation|Strategy,2014-05,2014-05,True,False
+270880,American Truck Simulator,True,included: launch matches release date,simulation & strategy,"Automobile Sim, Driving, Open World, Transportation, Simulation",Indie|Simulation,2016-02,2016-02,True,False
+244210,Assetto Corsa,True,included: counted from Early Access or beta start,simulation & strategy,"Racing, Automobile Sim, Simulation, Multiplayer, Driving",Indie|Racing|Simulation|Sports,2014-12,2013-11,True,False
+242920,Banished,True,included: launch matches release date,simulation & strategy,"City Builder, Colony Sim, Strategy, Simulation, Survival",Indie|Simulation|Strategy,2014-02,2014-02,False,False
+284160,BeamNG.drive,True,included: counted from Early Access or beta start,simulation & strategy,"Simulation, Driving, Physics, Realistic, Destruction",Racing|Simulation|Early Access,2015-05,2014-08,True,False
+960090,Bloons TD 6,True,included: launch matches release date,simulation & strategy,"Tower Defense, Strategy, Multiplayer, Singleplayer, Online Co-Op",Strategy,2018-12,2018-12,True,False
+397900,Business Tour - Board Game with Online Multiplayer,True,included: launch matches release date,simulation & strategy,"Board Game, Free to Play, Multiplayer, Strategy, Casual",Adventure|Casual|Indie|Massively Multiplayer|Simulation|Strategy|Free To Play,2017-07,2017-07,True,True
+645630,Car Mechanic Simulator 2018,True,included: launch matches release date,simulation & strategy,"Simulation, Automobile Sim, Driving, Multiplayer, Building",Racing|Simulation,2017-07,2017-07,False,False
+635260,CarX Drift Racing Online,True,included: launch matches release date,simulation & strategy,"Simulation, Racing, Multiplayer, Moddable, Sandbox",Action|Casual|Massively Multiplayer|Racing|Simulation|Sports,2017-11,2017-07,True,False
+255710,Cities: Skylines,True,included: launch matches release date,simulation & strategy,"City Builder, Simulation, Building, Management, Strategy",Simulation|Strategy,2015-03,2015-03,False,False
+949230,Cities: Skylines II,True,included: launch matches release date,simulation & strategy,"City Builder, Simulation, Building, Sandbox, Management",Simulation,2023-10,2023-10,False,False
+231430,Company of Heroes 2,True,included: launch matches release date,simulation & strategy,"Strategy, World War II, RTS, Multiplayer, Tactical",Strategy,2013-06,2013-06,True,False
+1158310,Crusader Kings III,True,included: launch matches release date,simulation & strategy,"Strategy, Medieval, Grand Strategy, Simulation, RPG",RPG|Simulation|Strategy,2020-09,2020-09,True,False
+1868140,DAVE THE DIVER,True,included: counted from Early Access or beta start,simulation & strategy,"Pixel Graphics, Management, Casual, Adventure, Relaxing",Adventure|Casual|RPG|Simulation,2023-06,2022-11,False,False
+435150,Divinity: Original Sin 2 - Definitive Edition,True,included: counted from Early Access or beta start,simulation & strategy,"RPG, Tactical RPG, Turn-Based Strategy, Story Rich, Fantasy",Adventure|RPG|Strategy,2017-09,2016-09,True,False
+1046930,Dota Underlords,True,included: launch matches release date,simulation & strategy,"Free to Play, Strategy, Auto Battler, Casual, Multiplayer",Casual|Strategy|Free To Play,2019-06,2019-06,True,True
+236110,Dungeon Defenders II,True,included: counted from Early Access or beta start,simulation & strategy,"Multiplayer, Online Co-Op, Co-op Campaign, Tower Defense, Singleplayer",Action|Indie|RPG|Strategy|Free To Play,2017-06,2014-11,True,True
+975370,Dwarf Fortress,True,included: launch matches release date,simulation & strategy,"Dwarves, Colony Sim, Base-Building, Simulation, Strategy",Indie|Simulation|Strategy,2022-12,2022-12,False,False
+1366540,Dyson Sphere Program,True,included: launch matches release date,simulation & strategy,"Automation, Base-Building, Space, Building, Resource Management",Indie|Simulation|Strategy|Early Access,2021-01,2021-01,False,False
+359320,Elite Dangerous,True,included: launch matches release date,simulation & strategy,"Space Sim, Space, Open World, Exploration, Sci-fi",Action|Adventure|Massively Multiplayer|RPG|Simulation|Strategy,2015-04,2015-04,True,False
+227300,Euro Truck Simulator 2,True,included: launch matches release date,simulation & strategy,"Driving, Transportation, Simulation, Open World, Automobile Sim",Indie|Simulation,2012-10,2013-01,True,False
+236850,Europa Universalis IV,True,included: launch matches release date,simulation & strategy,"Grand Strategy, Strategy, Historical, Simulation, 4X",Simulation|Strategy,2013-08,2013-08,True,False
+212680,FTL: Faster Than Light,True,included: launch matches release date,simulation & strategy,"Rogue-like, Space, Strategy, Sci-fi, Indie",Indie|Simulation|Strategy,2012-09,2012-09,False,False
+427520,Factorio,True,included: counted from Early Access or beta start,simulation & strategy,"Automation, Base-Building, Resource Management, Sandbox, Crafting",Casual|Indie|Simulation|Strategy,2020-08,2016-02,True,False
+787860,Farming Simulator 19,True,included: launch matches release date,simulation & strategy,"Simulation, Farming Sim, Multiplayer, Agriculture, Realistic",Simulation,2018-11,2018-11,True,False
+1248130,Farming Simulator 22,True,included: launch matches release date,simulation & strategy,"Simulation, Farming Sim, Co-op, Multiplayer, Agriculture",Simulation,2021-11,2021-11,True,False
+380600,Fishing Planet,True,included: counted from Early Access or beta start,simulation & strategy,"Fishing, Free to Play, Simulation, Multiplayer, Hobby Sim",Massively Multiplayer|Simulation|Sports|Free To Play,2017-08,2015-08,True,True
+1551360,Forza Horizon 5,True,included: launch matches release date,simulation & strategy,"Racing, Open World, Driving, Multiplayer, Automobile Sim",Action|Adventure|Racing|Simulation|Sports,2021-11,2021-11,True,False
+323190,Frostpunk,True,included: launch matches release date,simulation & strategy,"City Builder, Survival, Resource Management, Strategy, Post-apocalyptic",Simulation|Strategy,2018-04,2018-04,False,False
+265930,Goat Simulator,True,included: launch matches release date,simulation & strategy,"Simulation, Funny, Comedy, Open World, Sandbox",Casual|Indie|Simulation,2014-04,2014-03,True,False
+431240,Golf With Your Friends,True,included: counted from Early Access or beta start,simulation & strategy,"Multiplayer, Casual, Mini Golf, Sports, Golf",Casual|Indie|Sports,2020-05,2016-02,True,False
+365450,Hacknet,True,included: launch matches release date,simulation & strategy,"Hacking, Simulation, Programming, Typing, Story Rich",Indie|Simulation,2015-08,2015-08,False,False
+394360,Hearts of Iron IV,True,included: launch matches release date,simulation & strategy,"Strategy, World War II, Grand Strategy, War, Historical",Simulation|Strategy,2016-06,2016-06,True,False
+613100,House Flipper,True,included: launch matches release date,simulation & strategy,"Cleaning, Simulation, Design & Illustration, Singleplayer, Multiplayer",Action|Adventure|Casual|Indie|Massively Multiplayer|Simulation|Strategy,2018-05,2018-05,False,False
+1092790,Inscryption,True,included: launch matches release date,simulation & strategy,"Card Battler, Card Game, Story Rich, Deckbuilding, Horror",Adventure|Indie|Strategy,2021-10,2021-10,False,False
+648350,Jurassic World Evolution,True,included: launch matches release date,simulation & strategy,"Building, Dinosaurs, Simulation, Management, Strategy",Simulation|Strategy,2018-06,2018-06,False,False
+544810,KARDS - The WW2 Card Game,True,included: counted from Early Access or beta start,simulation & strategy,"Free to Play, Card Game, World War II, Trading Card Game, Wargame",Casual|Indie|Strategy|Free To Play,2020-04,2019-04,True,True
+220200,Kerbal Space Program,True,included: counted from Early Access or beta start,simulation & strategy,"Space, Simulation, Sandbox, Physics, Science",Indie|Simulation,2015-04,2013-03,False,False
+246420,Kingdom Rush  - Tower Defense,True,included: launch matches release date,simulation & strategy,"Tower Defense, Strategy, Singleplayer, 2D, Tactical",Strategy,2014-01,2014-01,False,False
+701160,Kingdom Two Crowns,True,included: launch matches release date,simulation & strategy,"Tower Defense, Minimalist, City Builder, Building, Base-Building",Adventure|Indie|Simulation|Strategy,2018-12,2018-12,True,False
+368230,Kingdom: Classic,True,included: launch matches release date,simulation & strategy,"Free to Play, Strategy, Singleplayer, Simulation, Base-Building",Indie|Simulation|Strategy,2015-10,2015-10,False,True
+568220,Lobotomy Corporation | Monster Management Simulation,True,included: launch matches release date,simulation & strategy,"Management, Difficult, Psychological Horror, Story Rich, Simulation",Indie|Simulation,2018-04,2017-11,False,False
+234140,Mad Max,True,included: launch matches release date,simulation & strategy,"Open World, Vehicular Combat, Post-apocalyptic, Action, Driving",Action|Adventure,2015-09,2015-09,False,False
+368260,Marvel's Midnight Suns,True,included: launch matches release date,simulation & strategy,"Superhero, Turn-Based Tactics, Deckbuilding, Turn-Based Strategy, Tactical RPG",RPG|Strategy,2022-12,2022-12,False,False
+244450,Men of War: Assault Squad 2,True,included: launch matches release date,simulation & strategy,"Strategy, World War II, War, RTS, Simulation",Action|Simulation|Strategy,2014-05,2014-02,True,False
+314160,Microsoft Flight Simulator X: Steam Edition,True,included: launch matches release date,simulation & strategy,"Flight, Simulation, Realistic, Open World, Multiplayer",Simulation,2014-12,2014-12,True,False
+261550,Mount & Blade II: Bannerlord,True,included: counted from Early Access or beta start,simulation & strategy,"Medieval, Strategy, Open World, RPG, War",Action|Indie|RPG|Simulation|Strategy,2022-10,2020-04,True,False
+516750,My Summer Car,True,included: counted from Early Access or beta start,simulation & strategy,"Automobile Sim, Simulation, Open World, Driving, Survival",Indie|Racing|Simulation,2025-01,2016-10,False,False
+1222680,Need for Speed™ Heat,True,included: launch matches release date,simulation & strategy,"Racing, Multiplayer, Open World, Driving, Singleplayer",Action|Adventure|Racing|Sports,2020-06,2020-06,True,False
+466560,Northgard: Definitive Edition,True,included: counted from Early Access or beta start,simulation & strategy,"Strategy, City Builder, RTS, Simulation, Base-Building",Adventure|Indie|Simulation|Strategy,2018-03,2017-02,True,False
+457140,Oxygen Not Included,True,included: counted from Early Access or beta start,simulation & strategy,"Colony Sim, Base-Building, Survival, Resource Management, Building",Indie|Simulation,2019-07,2017-02,False,False
+239030,"Papers, Please",True,included: launch matches release date,simulation & strategy,"Indie, Simulation, Point & Click, Pixel Graphics, Singleplayer",Adventure|Indie,2013-08,2013-08,False,False
+246620,Plague Inc: Evolved,True,included: counted from Early Access or beta start,simulation & strategy,"Strategy, Simulation, Outbreak Sim, Indie, Singleplayer",Casual|Indie|Simulation|Strategy,2016-02,2014-02,True,False
+493340,Planet Coaster,True,included: launch matches release date,simulation & strategy,"Simulation, Building, Management, Sandbox, Family Friendly",Action|Adventure|Casual|Simulation|Strategy,2016-11,2016-11,False,False
+703080,Planet Zoo,True,included: launch matches release date,simulation & strategy,"Management, Zoo, Simulation, Building, Sandbox",Casual|Simulation|Strategy,2019-11,2019-11,False,False
+233450,Prison Architect,True,included: counted from Early Access or beta start,simulation & strategy,"Simulation, Building, Sandbox, Base-Building, Colony Sim",Indie|Simulation|Strategy,2015-10,2013-03,False,False
+1128810,RISK: Global Domination,True,included: launch matches release date,simulation & strategy,"Free to Play, Multiplayer, Board Game, Strategy, Turn-Based Strategy",Casual|Strategy|Free To Play,2020-02,2020-02,True,True
+211500,RaceRoom Racing Experience,True,included: launch matches release date,simulation & strategy,"Free to Play, Racing, Automobile Sim, Simulation, Multiplayer",Racing|Simulation|Sports|Free To Play,2013-02,2012-09,True,True
+294100,RimWorld,True,included: counted from Early Access or beta start,simulation & strategy,"Colony Sim, Base-Building, Survival, Strategy, Sandbox",Indie|Simulation|Strategy,2018-10,2016-07,False,False
+766570,Russian Fishing 4,True,included: counted from Early Access or beta start,simulation & strategy,"Fishing, Multiplayer, Free to Play, Simulation, Nature",Adventure|Casual|Massively Multiplayer|RPG|Simulation|Sports|Free To Play,2021-11,2018-06,True,True
+526870,Satisfactory,True,included: counted from Early Access or beta start,simulation & strategy,"Base-Building, Automation, Open World, Crafting, Multiplayer",Adventure|Indie|Simulation|Strategy,2024-09,2020-06,True,False
+289070,Sid Meier’s Civilization® VI,True,included: launch matches release date,simulation & strategy,"Strategy, Turn-Based Strategy, Multiplayer, Historical, Grand Strategy",Strategy,2016-10,2016-10,True,False
+646570,Slay the Spire,True,included: counted from Early Access or beta start,simulation & strategy,"Roguelike Deckbuilder, Card Game, Card Battler, Rogue-like, Deckbuilding",Indie|Strategy,2019-01,2017-11,False,False
+244850,Space Engineers,True,included: counted from Early Access or beta start,simulation & strategy,"Sandbox, Building, Space, Survival, Simulation",Action|Indie|Simulation|Strategy,2019-02,2013-10,True,False
+212070,Star Conflict,True,included: launch matches release date,simulation & strategy,"Free to Play, Space Sim, Online Co-Op, Massively Multiplayer, Open World",Action|Adventure|Massively Multiplayer|RPG|Simulation|Free To Play,2013-02,2013-03,True,True
+413150,Stardew Valley,True,included: launch matches release date,simulation & strategy,"Farming Sim, Pixel Graphics, Multiplayer, Life Sim, Relaxing",Indie|RPG|Simulation,2016-02,2016-02,True,False
+281990,Stellaris,True,included: launch matches release date,simulation & strategy,"Space, Strategy, Grand Strategy, Sci-fi, 4X",Simulation|Strategy,2016-05,2016-05,True,False
+286160,Tabletop Simulator,True,included: counted from Early Access or beta start,simulation & strategy,"Tabletop, Board Game, Multiplayer, Simulation, Sandbox",Casual|Indie|RPG|Simulation|Strategy,2015-06,2014-04,True,False
+646910,The Crew™ 2,True,included: launch matches release date,simulation & strategy,"Racing, Open World, Automobile Sim, Multiplayer, Driving",Action|Massively Multiplayer|Racing,2018-06,2018-07,True,False
+641990,The Escapists 2,True,included: launch matches release date,simulation & strategy,"Multiplayer, Strategy, Pixel Graphics, Online Co-Op, Co-op",Indie|Simulation|Strategy,2017-08,2017-08,True,False
+376210,The Isle,True,included: launch matches release date,simulation & strategy,"Dinosaurs, Survival, Open World, Multiplayer, Simulation",Action|Adventure|Indie|Massively Multiplayer|Simulation|Early Access,2015-12,2015-12,True,False
+1222670,The Sims™ 4,True,included: launch matches release date,simulation & strategy,"Life Sim, Free to Play, Character Customization, Building, Simulation",Adventure|Casual|Simulation|Free To Play,2020-06,2020-06,False,True
+644930,They Are Billions,True,included: counted from Early Access or beta start,simulation & strategy,"Base-Building, Colony Sim, Strategy, Zombies, Survival",Strategy,2019-06,2017-11,False,False
+282070,This War of Mine,True,included: launch matches release date,simulation & strategy,"Survival, War, Atmospheric, Singleplayer, Strategy",Adventure|Indie|Simulation,2014-11,2014-11,False,False
+214950,Total War: ROME II - Emperor Edition,True,included: launch matches release date,simulation & strategy,"Strategy, Historical, Turn-Based Strategy, Grand Strategy, Rome",Strategy,2013-09,2013-09,True,False
+779340,Total War: THREE KINGDOMS,True,included: launch matches release date,simulation & strategy,"Strategy, Historical, War, Turn-Based Strategy, Grand Strategy",Action|Strategy,2019-05,2019-05,True,False
+364360,Total War: WARHAMMER,True,included: launch matches release date,simulation & strategy,"RPG, Strategy, Simulation, 4X, Grand Strategy",Action|Strategy,2016-05,2016-05,True,False
+594570,Total War: WARHAMMER II,True,included: launch matches release date,simulation & strategy,"Strategy, Fantasy, Turn-Based Strategy, RTS, Grand Strategy",Action|Strategy,2017-09,2017-09,True,False
+1142710,Total War: WARHAMMER III,True,included: launch matches release date,simulation & strategy,"Strategy, Turn-Based Strategy, Grand Strategy, RTS, Fantasy",Action|Strategy,2022-02,2022-02,True,False
+508440,Totally Accurate Battle Simulator,True,included: counted from Early Access or beta start,simulation & strategy,"Sandbox, Simulation, Funny, War, Strategy",Indie|Simulation|Strategy,2021-04,2019-04,True,False
+470220,UNO,True,included: launch matches release date,simulation & strategy,"Card Game, Multiplayer, Tabletop, Board Game, Casual",Casual,2017-01,2017-01,True,False
+236390,War Thunder,True,included: launch matches release date,simulation & strategy,"Free to Play, Vehicular Combat, Action, Simulation, Combat",Action|Massively Multiplayer|Simulation|Free To Play,2013-08,2013-08,True,True
+2186680,"Warhammer 40,000: Rogue Trader",True,included: launch matches release date,simulation & strategy,"RPG, Choices Matter, CRPG, Turn-Based Strategy, Character Customization",Action|Adventure|Indie|RPG|Strategy,2023-12,2023-12,True,False
+427730,Who's Your Daddy?!,True,included: launch matches release date,simulation & strategy,"Funny, Multiplayer, First-Person, Comedy, Simulation",Action|Casual|Indie,2016-05,2015-12,True,False
+552990,World of Warships,True,included: launch matches release date,simulation & strategy,"Massively Multiplayer, Realistic, Simulation, Military, Naval Combat",Action|Casual|Massively Multiplayer|RPG|Simulation|Sports|Strategy|Free To Play,2017-11,2017-11,True,True
+268500,XCOM® 2,True,included: launch matches release date,simulation & strategy,"Strategy, Turn-Based Combat, Tactical, Character Customization, RPG",Strategy,2016-02,2016-02,False,False
+601510,Yu-Gi-Oh! Duel Links,True,included: launch matches release date,simulation & strategy,"Free to Play, Card Game, Anime, Strategy, Multiplayer",Strategy|Free To Play,2017-11,2017-11,True,True
+1665460,eFootball™,True,included: launch matches release date,simulation & strategy,"Football (Soccer), Free to Play, Controller, Multiplayer, Sports",Simulation|Sports|Free To Play,2021-09,2021-10,True,True
+1468810,鬼谷八荒 Tale of Immortal,True,included: counted from Early Access or beta start,simulation & strategy,"Management, Singleplayer, Simulation, Mythology, Sandbox",Action|Adventure|Indie|RPG|Simulation,2023-05,2021-02,False,False
+977950,A Dance of Fire and Ice,True,included: launch matches release date,story & single-player,"Rhythm, Music, Difficult, Level Editor, Singleplayer",Indie,2019-01,2019-02,False,False
+214490,Alien: Isolation,True,included: launch matches release date,story & single-player,"Horror, Survival Horror, Sci-fi, Aliens, Atmospheric",Action,2014-10,2014-10,False,False
+812140,Assassin's Creed® Odyssey,True,included: launch matches release date,story & single-player,"Open World, Action-Adventure, RPG, Mythology, Assassins",Action|Adventure|RPG,2018-10,2018-10,False,False
+582160,Assassin's Creed® Origins,True,included: launch matches release date,story & single-player,"Open World, Assassins, Action-Adventure, Historical, RPG",Action|Adventure|RPG,2017-10,2017-11,False,False
+368500,Assassin's Creed® Syndicate,True,included: launch matches release date,story & single-player,"Assassins, Open World, Action, Stealth, Parkour",Action|Adventure,2015-11,2015-11,False,False
+1086940,Baldur's Gate 3,True,included: counted from Early Access or beta start,story & single-player,"RPG, Character Customization, Choices Matter, Turn-Based Combat, Story Rich",Adventure|RPG|Strategy,2023-08,2020-10,True,False
+208650,Batman™: Arkham Knight,True,included: launch matches release date,story & single-player,"Action, Open World, Superhero, Stealth, Singleplayer",Action|Adventure,2015-06,2015-06,False,False
+209000,Batman™: Arkham Origins,True,included: launch matches release date,story & single-player,"Action, Open World, Superhero, Adventure, Stealth",Action|Adventure,2013-10,2013-10,False,False
+1824220,Chivalry 2,True,included: launch matches release date,story & single-player,"Swordplay, Medieval, Massively Multiplayer, Multiplayer, Hack and Slash",Action|Massively Multiplayer,2022-06,2022-06,True,False
+1454400,Cookie Clicker,True,included: launch matches release date,story & single-player,"Incremental, Idler, Horror, Casual, Indie",Casual|Indie|Simulation|Strategy,2021-09,2021-09,False,False
+223710,Cry of Fear,True,included: launch matches release date,story & single-player,"Horror, Free to Play, Psychological Horror, Multiplayer, Survival Horror",Action|Adventure|Indie,2013-04,2013-04,True,True
+1091500,Cyberpunk 2077,True,included: launch matches release date,story & single-player,"Cyberpunk, Open World, Nudity, RPG, Singleplayer",RPG,2020-12,2020-12,False,False
+335300,DARK SOULS™ II: Scholar of the First Sin,True,included: launch matches release date,story & single-player,"Souls-like, Dark Fantasy, RPG, Difficult, Action",Action|RPG,2015-04,2015-04,True,False
+374320,DARK SOULS™ III,True,included: launch matches release date,story & single-player,"Souls-like, Dark Fantasy, Difficult, RPG, Atmospheric",Action,2016-04,2016-04,True,False
+570940,DARK SOULS™: REMASTERED,True,included: launch matches release date,story & single-player,"Souls-like, Dark Fantasy, RPG, Difficult, Action",Action,2018-05,2018-05,True,False
+262060,Darkest Dungeon®,True,included: counted from Early Access or beta start,story & single-player,"Turn-Based Combat, Dungeon Crawler, Dark Fantasy, Rogue-like, RPG",Indie|RPG|Strategy,2016-01,2015-02,False,False
+388410,Darksiders II Deathinitive Edition,True,included: launch matches release date,story & single-player,"Action, Hack and Slash, Adventure, RPG, Open World",Action|Adventure|RPG,2015-11,2015-11,False,False
+588650,Dead Cells,True,included: counted from Early Access or beta start,story & single-player,"Adventure, Rogue-like, Metroidvania, Action Roguelike, Pixel Graphics",Action|Adventure|Indie,2018-08,2017-05,False,False
+744900,Dead Frontier 2,True,included: counted from Early Access or beta start,story & single-player,"Free to Play, Multiplayer, Survival Horror, Horror, Zombies",Action|Indie|Massively Multiplayer|RPG|Free To Play,2019-07,2018-09,True,True
+1222140,Detroit: Become Human,True,included: launch matches release date,story & single-player,"Choices Matter, Story Rich, Multiple Endings, Cinematic, Singleplayer",Action|Adventure,2020-06,2020-06,False,False
+337000,Deus Ex: Mankind Divided,True,included: launch matches release date,story & single-player,"Cyberpunk, Stealth, RPG, Sci-fi, Story Rich",Action|RPG,2016-08,2016-08,False,False
+601150,Devil May Cry 5,True,included: launch matches release date,story & single-player,"Action, Hack and Slash, Great Soundtrack, Character Action Game, Demons",Action,2019-03,2019-03,True,False
+2344520,Diablo® IV,True,included: launch matches release date,story & single-player,"Action RPG, Hack and Slash, Loot, Isometric, RPG",Action|Adventure|Casual|Massively Multiplayer|RPG,2023-10,2023-10,True,False
+632470,Disco Elysium - The Final Cut,True,included: launch matches release date,story & single-player,"RPG, Story Rich, Choices Matter, Detective, Isometric",RPG,2019-10,2019-10,False,False
+205100,Dishonored,True,included: launch matches release date,story & single-player,"Stealth, First-Person, Assassins, Action, Steampunk",Action|Adventure,2012-10,2012-10,False,False
+403640,Dishonored 2,True,included: launch matches release date,story & single-player,"Stealth, First-Person, Action, Assassins, Singleplayer",Action,2016-11,2016-11,False,False
+698780,Doki Doki Literature Club!,True,included: launch matches release date,story & single-player,"Psychological Horror, Visual Novel, Anime, Free to Play, Dating Sim",Casual|Free To Play|Indie,2017-10,2017-10,False,True
+1637320,Dome Keeper,True,included: launch matches release date,story & single-player,"Singleplayer, Post-apocalyptic, Rogue-like, Action, Sci-fi",Action|Adventure|Indie|Simulation,2022-09,2022-10,True,False
+367500,Dragon's Dogma: Dark Arisen,True,included: launch matches release date,story & single-player,"RPG, Open World, Character Customization, Fantasy, Action",Action|Adventure|RPG,2016-01,2016-01,False,False
+1245620,ELDEN RING,True,included: launch matches release date,story & single-player,"Souls-like, Open World, Dark Fantasy, RPG, Difficult",Action|RPG,2022-02,2022-03,True,False
+311690,Enter the Gungeon,True,included: launch matches release date,story & single-player,"Bullet Hell, Action Roguelike, Rogue-like, Pixel Graphics, Difficult",Action|Adventure|Indie,2016-04,2016-04,True,False
+331470,Everlasting Summer,True,included: launch matches release date,story & single-player,"Visual Novel, Free to Play, Story Rich, Anime, Great Soundtrack",Adventure|Casual|Indie|Free To Play,2014-11,2014-11,False,True
+377160,Fallout 4,True,included: launch matches release date,story & single-player,"Open World, Post-apocalyptic, Singleplayer, Exploration, RPG",RPG,2015-11,2015-11,False,False
+1151340,Fallout 76,True,included: launch matches release date,story & single-player,"Open World, Multiplayer, Post-apocalyptic, RPG, Dark Comedy",RPG,2020-04,2020-04,True,False
+383870,Firewatch,True,included: launch matches release date,story & single-player,"Adventure, Atmospheric, Story Rich, Walking Simulator, Mystery",Adventure|Indie,2016-02,2016-02,False,False
+319510,Five Nights at Freddy's,True,included: launch matches release date,story & single-player,"Horror, Singleplayer, Survival Horror, Robots, Psychological Horror",Indie|Simulation,2014-08,2014-08,False,False
+738060,Freddy Fazbear's Pizzeria Simulator,True,included: launch matches release date,story & single-player,"Free to Play, Horror, Singleplayer, Robots, Survival Horror",Free To Play|Indie|Simulation,2017-12,2017-12,False,True
+240720,Getting Over It with Bennett Foddy,True,included: launch matches release date,story & single-player,"Psychological Horror, Difficult, Singleplayer, Physics, Philosophical",Action,2017-12,2017-12,False,False
+1593500,God of War,True,included: launch matches release date,story & single-player,"Action, Singleplayer, Story Rich, Adventure, Mythology",Action|Adventure|RPG,2022-01,2022-01,False,False
+1533390,Gorilla Tag,True,included: counted from Early Access or beta start,story & single-player,"VR, Psychological Horror, Multiplayer, First-Person, Parkour",Action|Casual,2023-01,2021-02,True,False
+219990,Grim Dawn,True,included: counted from Early Access or beta start,story & single-player,"Action RPG, Hack and Slash, Loot, Isometric, Dark Fantasy",Action|Adventure|Indie|RPG,2016-02,2013-11,True,False
+1659040,HITMAN World of Assassination,True,included: launch matches release date,story & single-player,"Stealth, Assassins, Singleplayer, VR, Action",Action|Adventure,2022-01,2022-01,False,False
+1145360,Hades,True,included: counted from Early Access or beta start,story & single-player,"Action Roguelike, Rogue-lite, Hack and Slash, Indie, Mythology",Action|Indie|RPG,2020-09,2019-12,False,False
+414340,Hellblade: Senua's Sacrifice,True,included: launch matches release date,story & single-player,"Atmospheric, Psychological, Female Protagonist, Story Rich, Mythology",Action|Adventure|Indie,2017-08,2017-08,False,False
+269210,Hero Siege,True,included: launch matches release date,story & single-player,"Action RPG, Pixel Graphics, Hack and Slash, Action Roguelike, RPG",Action|Adventure|Indie|Massively Multiplayer|RPG,2014-01,2014-02,True,False
+990080,Hogwarts Legacy,True,included: launch matches release date,story & single-player,"Magic, Open World, Fantasy, Singleplayer, Adventure",Action|Adventure|RPG,2023-02,2023-02,False,False
+367520,Hollow Knight,True,included: launch matches release date,story & single-player,"Metroidvania, Platformer, Souls-like, Difficult, Great Soundtrack",Action|Adventure|Indie,2017-02,2017-02,False,False
+2420510,HoloCure - Save the Fans!,True,included: launch matches release date,story & single-player,"Pixel Graphics, Bullet Heaven, Anime, Action Roguelike, Bullet Hell",Action|Adventure|Casual|Indie,2023-08,2023-08,False,True
+304430,INSIDE,True,included: launch matches release date,story & single-player,"2.5D, Puzzle-Platformer, Atmospheric, Dark, Horror",Action|Adventure|Indie,2016-07,2016-07,False,False
+460950,Katana ZERO,True,included: launch matches release date,story & single-player,"Pixel Graphics, Action, Story Rich, Great Soundtrack, Platformer",Action|Indie,2019-04,2019-04,False,False
+379430,Kingdom Come: Deliverance,True,included: launch matches release date,story & single-player,"Medieval, RPG, Open World, Singleplayer, Realistic",Action|Adventure|RPG,2018-02,2018-02,False,False
+899770,Last Epoch,True,included: counted from Early Access or beta start,story & single-player,"Action RPG, Loot, Hack and Slash, RPG, Isometric",Action|Adventure|Indie|RPG,2024-02,2019-05,True,False
+391720,Layers of Fear (2016),True,included: launch matches release date,story & single-player,"Horror, Psychological Horror, Atmospheric, Walking Simulator, First-Person",Adventure|Indie,2016-02,2015-08,False,False
+319630,Life is Strange - Episode 1,True,included: launch matches release date,story & single-player,"Story Rich, Choices Matter, Great Soundtrack, Female Protagonist, Time Travel",Action|Adventure,2015-01,2015-02,False,True
+532210,Life is Strange 2,True,included: launch matches release date,story & single-player,"Choices Matter, Story Rich, Adventure, Singleplayer, Great Soundtrack",Adventure,2018-09,2018-10,False,True
+554620,Life is Strange: Before the Storm,True,included: launch matches release date,story & single-player,"Story Rich, Choices Matter, Great Soundtrack, Female Protagonist, Atmospheric",Action|Adventure,2017-08,2017-08,False,False
+424840,Little Nightmares,True,included: launch matches release date,story & single-player,"Horror, Atmospheric, Adventure, Singleplayer, Puzzle-Platformer",Adventure,2017-04,2017-04,False,False
+434650,Lost Castle / 失落城堡,True,included: launch matches release date,story & single-player,"4 Player Local, Action Roguelike, Beat 'em up, Side Scroller, Dungeon Crawler",Action|Adventure|Indie|RPG,2016-08,2016-02,True,False
+235460,METAL GEAR RISING: REVENGEANCE,True,included: launch matches release date,story & single-player,"Great Soundtrack, Hack and Slash, Action, Spectacle fighter, Swordplay",Action,2014-01,2014-01,False,False
+287700,METAL GEAR SOLID V: THE PHANTOM PAIN,True,included: launch matches release date,story & single-player,"Stealth, Open World, Action, Story Rich, Tactical",Action|Adventure,2015-09,2015-09,True,False
+1030830,Mafia II: Definitive Edition,True,included: launch matches release date,story & single-player,"Action, Adventure, Crime, Open World, Story Rich",Action|Adventure,2020-05,2020-05,False,False
+360430,Mafia III: Definitive Edition,True,included: counted from Early Access or beta start,story & single-player,"Crime, Open World, Action, Story Rich, Singleplayer",Action|Adventure,2020-05,2016-10,False,False
+1030840,Mafia: Definitive Edition,True,included: launch matches release date,story & single-player,"Open World, Crime, Story Rich, Action, Singleplayer",Action|Adventure,2020-09,2020-10,False,False
+1817070,Marvel’s Spider-Man Remastered,True,included: launch matches release date,story & single-player,"Open World, Superhero, Action, Singleplayer, Story Rich",Action|Adventure|Casual,2022-08,2022-08,False,False
+241930,Middle-earth™: Shadow of Mordor™,True,included: launch matches release date,story & single-player,"Open World, Action, Fantasy, Adventure, Third Person",,2014-09,2014-09,False,False
+356190,Middle-earth™: Shadow of War™,True,included: launch matches release date,story & single-player,"Open World, Action, RPG, Singleplayer, Fantasy",Action|Adventure|RPG,2017-10,2017-10,False,False
+1832640,Mirror 2: Project X,True,included: launch matches release date,story & single-player,"3D, Match 3, Anime, Female Protagonist, Visual Novel",Adventure|Indie|RPG|Early Access,2022-01,2022-01,False,False
+788100,Neon Abyss,True,included: launch matches release date,story & single-player,"Rogue-like, Platformer, Bullet Heaven, Loot, Procedural Generation",Action|Adventure|Indie|RPG,2020-07,2020-07,False,False
+524220,NieR:Automata™,True,included: launch matches release date,story & single-player,"Hack and Slash, RPG, Great Soundtrack, Story Rich, Female Protagonist",Action|RPG,2017-03,2017-03,False,False
+485510,Nioh: Complete Edition,True,included: launch matches release date,story & single-player,"Souls-like, Action, RPG, Difficult, Hack and Slash",Action|RPG,2017-11,2017-11,True,False
+881100,Noita,True,included: counted from Early Access or beta start,story & single-player,"Physics, Rogue-like, Pixel Graphics, Difficult, Dungeon Crawler",Action|Adventure|Indie|RPG|Simulation,2020-10,2019-10,False,False
+387290,Ori and the Blind Forest: Definitive Edition,True,included: launch matches release date,story & single-player,"Atmospheric, Metroidvania, Great Soundtrack, Platformer, Adventure",Action,2016-04,2016-05,False,False
+1057090,Ori and the Will of the Wisps,True,included: launch matches release date,story & single-player,"Beautiful, Metroidvania, Platformer, Great Soundtrack, Singleplayer",Action,2020-03,2020-03,False,False
+238320,Outlast,True,included: launch matches release date,story & single-player,"Horror, First-Person, Survival Horror, Atmospheric, Psychological Horror",Action|Adventure|Indie,2013-09,2013-09,False,False
+414700,Outlast 2,True,included: launch matches release date,story & single-player,"Horror, Psychological Horror, Survival Horror, First-Person, Gore",Action|Adventure|Indie,2017-04,2017-04,False,False
+223470,POSTAL 2,True,included: launch matches release date,story & single-player,"Violent, Dark Humor, Open World, First-Person, Funny",Action|Adventure|Indie,2012-11,2012-11,False,False
+238960,Path of Exile,True,included: launch matches release date,story & single-player,"Free to Play, Action RPG, Dark Fantasy, Hack and Slash, Loot",Action|Adventure|Indie|Massively Multiplayer|RPG|Free To Play,2013-10,2013-10,True,True
+640820,Pathfinder: Kingmaker — Enhanced Plus Edition,True,included: launch matches release date,story & single-player,"RPG, Party-Based RPG, Fantasy, CRPG, Isometric",Adventure|RPG,2018-09,2018-09,False,False
+1184370,Pathfinder: Wrath of the Righteous - Enhanced Edition,True,included: launch matches release date,story & single-player,"RPG, Choices Matter, CRPG, Singleplayer, Turn-Based Combat",Action|Adventure|Indie|RPG|Strategy,2021-09,2021-09,False,False
+1721470,Poppy Playtime,True,included: launch matches release date,story & single-player,"Horror, Singleplayer, Free to Play, Puzzle, First-Person",Action|Adventure|Indie,2021-10,2021-10,False,True
+480490,Prey,True,included: launch matches release date,story & single-player,"Sci-fi, Immersive Sim, Space, Singleplayer, Horror",Action|Adventure,2017-05,2017-05,False,False
+1174180,Red Dead Redemption 2,True,included: launch matches release date,story & single-player,"Open World, Story Rich, Western, Multiplayer, Adventure",Action|Adventure,2019-12,2019-12,True,False
+883710,Resident Evil 2,True,included: launch matches release date,story & single-player,"Zombies, Survival Horror, Horror, Singleplayer, Remake",Action,2019-01,2019-01,False,False
+952060,Resident Evil 3,True,included: launch matches release date,story & single-player,"Action, Zombies, Horror, Female Protagonist, Multiplayer",Action,2020-04,2020-04,True,False
+254700,Resident Evil 4 (2005),True,included: launch matches release date,story & single-player,"Inventory Management, Survival Horror, Action, Zombies, Horror",Action|Adventure,2014-02,2014-02,False,False
+418370,Resident Evil 7 Biohazard,True,included: launch matches release date,story & single-player,"Horror, Survival Horror, First-Person, Singleplayer, VR",Action|Adventure,2017-01,2017-01,False,False
+1196590,Resident Evil Village,True,included: launch matches release date,story & single-player,"Survival Horror, Horror, First-Person, Singleplayer, Action",Action,2021-05,2021-05,False,False
+391220,Rise of the Tomb Raider™,True,included: launch matches release date,story & single-player,"Adventure, Action, Female Protagonist, Singleplayer, Third Person",Action|Adventure,2016-02,2016-02,False,False
+1466640,Road 96 🛣️,True,included: launch matches release date,story & single-player,"Choices Matter, Adventure, 1990's, Choose Your Own Adventure, Story Rich",Action|Adventure|Indie,2021-08,2021-08,False,False
+302510,Ryse: Son of Rome,True,included: launch matches release date,story & single-player,"Hack and Slash, Action, Quick-Time Events, Rome, Historical",Action,2014-10,2014-10,True,False
+1262350,SIGNALIS,True,included: launch matches release date,story & single-player,"Survival Horror, Psychological Horror, Female Protagonist, Sci-fi, Atmospheric",Action|Adventure|Indie,2022-10,2022-11,False,False
+282140,SOMA,True,included: launch matches release date,story & single-player,"Horror, Psychological Horror, Atmospheric, Story Rich, Sci-fi",Action|Adventure|Indie,2015-09,2015-09,False,False
+1172380,STAR WARS Jedi: Fallen Order™,True,included: launch matches release date,story & single-player,"Action-Adventure, Souls-like, Third Person, Open World, Story Rich",Action|Adventure,2019-11,2019-11,False,False
+814380,Sekiro™: Shadows Die Twice - GOTY Edition,True,included: launch matches release date,story & single-player,"Souls-like, Difficult, Action, Singleplayer, Ninja",Action|Adventure,2019-03,2019-03,False,False
+750920,Shadow of the Tomb Raider: Definitive Edition,True,included: launch matches release date,story & single-player,"Adventure, Action, Female Protagonist, Singleplayer, Open World",Action|Adventure,2018-09,2018-09,False,False
+307690,Sleeping Dogs: Definitive Edition,True,included: launch matches release date,story & single-player,"Open World, Action, Martial Arts, Crime, Singleplayer",Action|Adventure|Racing,2014-10,2014-10,False,False
+433340,Slime Rancher,True,included: counted from Early Access or beta start,story & single-player,"Cute, Exploration, Adventure, Singleplayer, Open World",Action|Adventure|Indie|Simulation,2017-08,2016-01,False,False
+488790,South Park™: The Fractured But Whole™,True,included: launch matches release date,story & single-player,"RPG, Comedy, Dark Humor, Funny, Superhero",RPG,2017-10,2017-10,False,False
+213670,South Park™: The Stick of Truth™,True,included: launch matches release date,story & single-player,"RPG, Comedy, Adventure, Funny, Dark Humor",Action|Adventure|RPG,2014-03,2014-03,False,False
+1716740,Starfield,True,included: launch matches release date,story & single-player,"Space, Open World, Singleplayer, RPG, Sci-fi",RPG,2023-09,2023-09,False,False
+1332010,Stray,True,included: launch matches release date,story & single-player,"Cats, Adventure, Atmospheric, Singleplayer, Cyberpunk",Adventure|Indie,2022-07,2022-07,False,False
+740130,Tales of ARISE,True,included: counted from Early Access or beta start,story & single-player,"Anime, JRPG, RPG, Action RPG, Open World",Action|RPG,2023-11,2021-09,False,False
+845070,The Awesome Adventures of Captain Spirit,True,included: launch matches release date,story & single-player,"Free to Play, Story Rich, Adventure, Choices Matter, Atmospheric",Adventure|Free To Play,2018-06,2018-07,False,True
+250900,The Binding of Isaac: Rebirth,True,included: launch matches release date,story & single-player,"Action Roguelike, Rogue-like, Indie, Replay Value, Difficult",Action,2014-11,2014-11,True,False
+489830,The Elder Scrolls V: Skyrim Special Edition,True,included: launch matches release date,story & single-player,"Open World, RPG, Fantasy, Adventure, Singleplayer",RPG,2016-10,2016-10,False,False
+292030,The Witcher 3: Wild Hunt — Remastered,True,included: launch matches release date,story & single-player,"Open World, RPG, Story Rich, Atmospheric, Fantasy",RPG,2015-05,2015-05,False,False
+475150,Titan Quest Anniversary Edition,True,included: launch matches release date,story & single-player,"RPG, Hack and Slash, Action RPG, Loot, Mythology",Action|RPG,2016-08,2016-09,True,False
+871720,Ultimate Custom Night,True,included: launch matches release date,story & single-player,"Free to Play, Horror, Singleplayer, Survival Horror, Difficult",Action|Free To Play|Indie,2018-06,2018-07,False,True
+391540,Undertale,True,included: launch matches release date,story & single-player,"Great Soundtrack, Story Rich, Choices Matter, Multiple Endings, Pixel Graphics",Indie|RPG,2015-09,2015-09,False,False
+1794680,Vampire Survivors,True,included: counted from Early Access or beta start,story & single-player,"Action Roguelike, Bullet Hell, Rogue-lite, Pixel Graphics, Vampires",Action|Casual|Indie|RPG,2022-10,2022-01,True,False
+447040,Watch_Dogs® 2,True,included: launch matches release date,story & single-player,"Open World, Hacking, Multiplayer, Action, Parkour",Action|Adventure,2016-11,2016-12,True,False
+243470,Watch_Dogs™,True,included: launch matches release date,story & single-player,"Open World, Hacking, Action, Multiplayer, Third Person",Action|Adventure,2014-05,2014-05,True,False
+424370,Wolcen: Lords of Mayhem,True,included: counted from Early Access or beta start,story & single-player,"Action RPG, Hack and Slash, Isometric, Singleplayer, RPG",Action|Adventure|Indie|RPG,2020-02,2017-06,False,False
+518790,theHunter: Call of the Wild™,True,included: launch matches release date,story & single-player,"Hunting, Open World, Multiplayer, Nature, Relaxing",Adventure|Simulation|Sports,2017-02,2017-02,True,True
+251570,7 Days to Die,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Zombies, Multiplayer, Open World, Open World Survival Craft",Action|Adventure|Indie|RPG|Simulation|Strategy,2024-07,2013-12,True,False
+2399830,ARK: Survival Ascended,True,included: launch matches release date,survival & sandbox,"Survival, Open World, Multiplayer, Dinosaurs, Base-Building",Action|Adventure|Indie|Massively Multiplayer|RPG|Early Access,2023-10,2023-10,True,False
+346110,ARK: Survival Evolved,True,included: counted from Early Access or beta start,survival & sandbox,"Open World Survival Craft, Survival, Multiplayer, Open World, Dinosaurs",Action|Adventure|Indie|Massively Multiplayer|RPG,2017-08,2015-06,True,False
+361420,ASTRONEER,True,included: counted from Early Access or beta start,survival & sandbox,"Multiplayer, Open World Survival Craft, Open World, Space, Survival",Adventure|Indie,2019-02,2016-12,True,False
+629730,Blade and Sorcery,True,included: counted from Early Access or beta start,survival & sandbox,"VR, Swordplay, Moddable, Gore, Sandbox",Action|Adventure|Indie|RPG|Simulation,2024-06,2018-12,False,False
+440900,Conan Exiles Enhanced,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Open World, Nudity, Building, Open World Survival Craft",Action|Adventure|Massively Multiplayer|RPG|Simulation|Strategy,2018-05,2017-01,True,False
+1313140,Cult of the Lamb,True,included: launch matches release date,survival & sandbox,"Base-Building, Action Roguelike, Cute, Cult, Singleplayer",Action|Adventure|Indie|Strategy,2022-08,2022-08,True,False
+221100,DayZ,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Open World, Zombies, Online Co-Op, Multiplayer",Action|Adventure|Massively Multiplayer,2018-12,2013-12,True,False
+1259420,Days Gone,True,included: launch matches release date,survival & sandbox,"Open World, Zombies, Singleplayer, Survival, Post-apocalyptic",Action|Adventure,2021-05,2021-05,False,False
+219740,Don't Starve,True,included: launch matches release date,survival & sandbox,"Survival, Open World Survival Craft, Crafting, Adventure, Indie",Adventure|Indie|Simulation,2013-04,2013-01,False,False
+322330,Don't Starve Together,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Open World Survival Craft, Multiplayer, Co-op, Open World",Action|Adventure|Indie|RPG|Simulation|Strategy,2016-04,2014-12,True,False
+588430,Fallout Shelter,True,included: launch matches release date,survival & sandbox,"Free to Play, Base-Building, Survival, Post-apocalyptic, Singleplayer",RPG|Simulation|Free To Play,2017-03,2017-04,False,True
+505460,Foxhole,True,included: counted from Early Access or beta start,survival & sandbox,"Massively Multiplayer, Wargame, Military, Base-Building, Sandbox",Action|Indie|Massively Multiplayer|RPG|Strategy,2022-09,2017-07,True,False
+815370,Green Hell,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Open World Survival Craft, Multiplayer, Online Co-Op, Open World",Action|Adventure|Indie|Simulation,2019-09,2018-09,True,False
+962130,Grounded,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Multiplayer, Co-op, Open World Survival Craft, Base-Building",Action|Adventure,2022-09,2020-08,True,False
+555570,Infestation: The New Z,True,included: launch matches release date,survival & sandbox,"Zombies, Free to Play, Survival, Multiplayer, Open World",Action|Indie|Massively Multiplayer|RPG|Free To Play,2016-11,2016-11,True,True
+233860,Kenshi,True,included: counted from Early Access or beta start,survival & sandbox,"Open World, Sandbox, Survival, RPG, Immersive Sim",Action|Indie|RPG|Simulation|Strategy,2018-12,2013-03,False,False
+275850,No Man's Sky,True,included: launch matches release date,survival & sandbox,"Open World, Space, Open World Survival Craft, Exploration, Sci-fi",Action|Adventure,2016-08,2016-08,True,False
+224260,No More Room in Hell,True,included: launch matches release date,survival & sandbox,"Free to Play, Zombies, Multiplayer, Survival, Horror",Action|Indie|Free To Play,2013-10,2013-11,True,True
+1118200,People Playground,True,included: launch matches release date,survival & sandbox,"Sandbox, Gore, Physics, Violent, Moddable",Action|Casual|Indie|Simulation,2019-07,2019-08,False,False
+648800,Raft,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Multiplayer, Open World Survival Craft, Co-op, Crafting",Adventure|Indie|Simulation,2022-06,2018-05,True,False
+312520,Rain World,True,included: launch matches release date,survival & sandbox,"Difficult, Atmospheric, Survival, Exploration, Indie",Action|Adventure|Indie,2017-03,2017-04,True,False
+252490,Rust,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Crafting, Multiplayer, Open World, Open World Survival Craft",Action|Adventure|Indie|Massively Multiplayer|RPG,2018-02,2013-12,True,False
+513710,SCUM,True,included: counted from Early Access or beta start,survival & sandbox,"Open World Survival Craft, Open World, Survival, Massively Multiplayer, Nudity",Action|Adventure|Indie|Massively Multiplayer,2025-06,2018-09,True,False
+387990,Scrap Mechanic,True,included: counted from Early Access or beta start,survival & sandbox,"Building, Sandbox, Survival, Multiplayer, Open World",Action|Adventure|Indie|Simulation,2026-07,2016-01,True,False
+1326470,Sons Of The Forest,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Open World, Multiplayer, Co-op, Survival Horror",Action|Adventure|Indie|Simulation,2024-02,2023-03,True,False
+211820,Starbound,True,included: counted from Early Access or beta start,survival & sandbox,"Open World Survival Craft, Sandbox, Survival, Space, Adventure",Action|Adventure|Casual|Indie|RPG,2016-07,2013-12,True,False
+495420,State of Decay 2: Juggernaut Edition,True,included: launch matches release date,survival & sandbox,"Survival, Open World, Zombies, Base-Building, Multiplayer",Action|RPG|Simulation,2020-03,2020-03,True,False
+264710,Subnautica,True,included: counted from Early Access or beta start,survival & sandbox,"Open World Survival Craft, Survival, Horror, Underwater, Open World",Adventure|Indie,2018-01,2015-02,False,False
+848450,Subnautica: Below Zero,True,included: counted from Early Access or beta start,survival & sandbox,"Open World Survival Craft, Survival, Underwater, Singleplayer, Open World",Adventure|Indie,2021-05,2019-02,False,False
+1167630,Teardown,True,included: counted from Early Access or beta start,survival & sandbox,"Destruction, Physics, Sandbox, Voxel, Multiplayer",Action|Indie|Simulation|Strategy,2022-04,2020-11,True,False
+242760,The Forest,True,included: counted from Early Access or beta start,survival & sandbox,"Open World Survival Craft, Survival, Horror, Open World, Crafting",Action|Adventure|Indie|Simulation,2018-04,2014-05,True,False
+305620,The Long Dark,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Open World Survival Craft, Open World, Exploration, Atmospheric",Adventure|Indie|Simulation|Strategy,2017-08,2014-09,False,False
+858820,Tribes of Midgard,True,included: launch matches release date,survival & sandbox,"Open World Survival Craft, Online Co-Op, Multiplayer, Action RPG, PvE",Action|Adventure|Indie|RPG,2021-07,2021-08,True,False
+304930,Unturned,True,included: counted from Early Access or beta start,survival & sandbox,"Free to Play, Survival, Zombies, Multiplayer, Open World",Action|Adventure|Casual|Indie|Free To Play,2017-07,2014-07,True,True
+1604030,V Rising,True,included: counted from Early Access or beta start,survival & sandbox,"Survival, Open World, Base-Building, Vampires, Multiplayer",Action|Adventure|Massively Multiplayer,2024-05,2022-05,True,False
+892970,Valheim,True,included: counted from Early Access or beta start,survival & sandbox,"Open World Survival Craft, Survival, Online Co-Op, Open World, Multiplayer",Action|Adventure|Indie|RPG,2026-09,2021-02,True,False
+278360,A Story About My Uncle,False,excluded: almost no players for months after release (e.g. Among Us),,,Adventure|Casual|Indie,2014-05,2015-06,False,False
+630,Alien Swarm,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|Free To Play,2010-07,2012-07,True,True
+945360,Among Us,False,excluded: almost no players for months after release (e.g. Among Us),,,Casual,2018-11,2019-06,True,False
+2379780,Balatro,False,excluded: less than 3 years since launch,,,Casual|Indie|Strategy,2024-02,2024-02,False,False
+8850,BioShock® 2,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2010-02,2012-07,True,False
+7670,BioShock™,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|RPG,2007-08,2012-07,False,False
+2358720,Black Myth: Wukong,False,excluded: less than 3 years since launch,,,Action|Adventure|RPG,2024-08,2024-08,False,False
+365670,Blender,False,"excluded: software, not a game",,,Animation & Modeling|Design & Illustration|Video Production,2015-04,2015-04,False,True
+2406770,Bodycam,False,excluded: less than 3 years since launch,,,Action|Indie|Massively Multiplayer|Simulation|Strategy|Early Access,2024-06,2024-06,True,False
+2835570,Buckshot Roulette,False,excluded: less than 3 years since launch,,,Action|Indie|Simulation,2024-04,2024-04,True,False
+10090,Call of Duty: World at War,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2008-11,2012-07,True,False
+7940,Call of Duty® 4: Modern Warfare® (2007),False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2007-11,2012-07,True,False
+10180,Call of Duty®: Modern Warfare® 2 (2009),False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2009-11,2012-07,True,False
+2567870,Chained Together,False,excluded: less than 3 years since launch,,,Adventure|Casual|Indie|Simulation,2024-06,2024-06,True,False
+1903340,Clair Obscur: Expedition 33,False,excluded: less than 3 years since launch,,,Action|RPG,2025-04,2025-04,False,False
+2881650,Content Warning,False,excluded: less than 3 years since launch,,,Action|Adventure|Indie,2024-04,2024-04,True,False
+10,Counter-Strike,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2000-11,2012-07,True,False
+730,Counter-Strike 2,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|Free To Play,2012-08,2012-07,True,True
+80,Counter-Strike: Condition Zero,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2004-03,2012-07,True,False
+240,Counter-Strike: Source,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2004-11,2012-07,True,False
+1366800,Crosshair X,False,"excluded: software, not a game",,,Action|Adventure|Indie|Software Training|Utilities,2020-08,2021-02,False,False
+223750,DCS World Steam Edition,False,excluded: almost no players for months after release (e.g. Among Us),,,Simulation|Free To Play,2013-08,2014-03,True,True
+1790600,DRAGON BALL: Sparking! ZERO,False,excluded: less than 3 years since launch,,,Action,2024-10,2024-10,True,False
+332950,Dark Deception,False,excluded: almost no players for months after release (e.g. Among Us),,,Action|Adventure|Indie|Free To Play,2018-09,2019-06,False,True
+300,Day of Defeat: Source,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2010-07,2012-07,True,False
+570,Dota 2,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|Strategy|Free To Play,2013-07,2012-07,True,True
+1845910,Dragon Age™: The Veilguard,False,excluded: less than 3 years since launch,,,Action|Adventure|RPG|Strategy,2024-10,2024-11,False,False
+2054970,Dragon's Dogma 2,False,excluded: less than 3 years since launch,,,Action|RPG,2024-03,2024-03,False,False
+2622380,ELDEN RING NIGHTREIGN,False,excluded: less than 3 years since launch,,,Action|RPG,2025-05,2025-06,True,False
+8500,EVE Online,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|Massively Multiplayer|RPG|Strategy|Free To Play,2010-12,2012-07,True,True
+2051620,Enlisted,False,excluded: less than 3 years since launch,,,Action|Massively Multiplayer|Free To Play,2024-07,2024-07,True,True
+1203620,Enshrouded,False,excluded: less than 3 years since launch,,,Action|Adventure|Indie|RPG,2026-10,2024-01,True,False
+2515020,FINAL FANTASY XVI,False,excluded: less than 3 years since launch,,,Action|RPG,2024-09,2024-09,False,False
+2300320,Farming Simulator 25,False,excluded: less than 3 years since launch,,,Simulation,2024-11,2024-11,True,False
+4000,Garry's Mod,False,excluded: already on Steam when SteamCharts began (July 2012),,,Casual|Indie|Simulation,2006-11,2012-07,True,False
+2215430,Ghost of Tsushima DIRECTOR'S CUT,False,excluded: less than 3 years since launch,,,Action|Adventure,2024-05,2024-05,True,False
+2322010,God of War Ragnarök,False,excluded: less than 3 years since launch,,,Action|Adventure|RPG,2024-09,2024-09,False,False
+881020,Granblue Fantasy: Relink,False,excluded: less than 3 years since launch,,,Action|Adventure|RPG,2024-01,2024-02,True,False
+3240220,Grand Theft Auto V Enhanced,False,excluded: less than 3 years since launch,,,Action|Adventure|Racing,2025-03,2025-03,True,False
+2479810,Gray Zone Warfare,False,excluded: less than 3 years since launch,,,Action|Massively Multiplayer|Simulation|Early Access,2024-04,2024-05,True,False
+553850,HELLDIVERS™ 2,False,excluded: less than 3 years since launch,,,Action,2024-02,2024-02,True,False
+1145350,Hades II,False,excluded: less than 3 years since launch,,,Action|Indie|RPG,2025-09,2024-05,False,False
+70,Half-Life,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,1998-11,2012-07,True,False
+220,Half-Life 2,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2004-11,2012-07,False,False
+50,Half-Life: Opposing Force,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,1999-11,2012-07,True,False
+1030300,Hollow Knight: Silksong,False,excluded: less than 3 years since launch,,,Action|Adventure|Indie,2025-09,2025-09,False,False
+8190,Just Cause 2,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|Adventure,2010-03,2012-07,False,False
+1250,Killing Floor,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2009-05,2012-07,True,False
+1771300,Kingdom Come: Deliverance II,False,excluded: less than 3 years since launch,,,Action|Adventure|RPG,2025-02,2025-02,False,False
+500,Left 4 Dead,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2008-11,2012-07,True,False
+550,Left 4 Dead 2,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2009-11,2012-07,True,False
+3097560,Liar's Bar,False,excluded: less than 3 years since launch,,,Casual|Indie|Simulation|Strategy|Early Access,2024-10,2024-10,True,False
+993090,Lossless Scaling,False,"excluded: software, not a game",,,Utilities,2018-12,2021-09,False,False
+1363080,Manor Lords,False,excluded: less than 3 years since launch,,,Simulation|Strategy|Early Access,2024-04,2024-05,False,False
+2767030,Marvel Rivals,False,excluded: less than 3 years since launch,,,Action|Adventure|Casual|Massively Multiplayer|Racing|RPG|Strategy|Free To Play,2024-12,2024-12,True,True
+686060,Mewgenics,False,excluded: less than 3 years since launch,,,Adventure|Indie|RPG|Simulation|Strategy,2026-02,2026-02,False,False
+2527500,MiSide,False,excluded: less than 3 years since launch,,,Adventure|Indie|RPG|Simulation,2024-12,2024-12,False,False
+2246340,Monster Hunter Wilds,False,excluded: less than 3 years since launch,,,Action|Adventure|RPG,2025-02,2025-03,True,False
+774171,Muse Dash,False,excluded: no SteamCharts player data,,,Action|Casual|Indie,2019-06,,False,False
+1371980,No Rest for the Wicked,False,excluded: less than 3 years since launch,,,Action|Adventure|RPG|Early Access,2024-04,2024-04,True,False
+232770,POSTAL,False,excluded: almost no players for months after release (e.g. Among Us),,,Action|Indie,1997-11,2019-12,False,True
+1623730,Palworld,False,excluded: less than 3 years since launch,,,Action|Adventure|Indie|RPG,2026-07,2024-01,True,False
+4115450,Phantom Blade Zero,False,excluded: less than 3 years since launch,,,Action|RPG,2026-10,2026-11,False,False
+3590,Plants vs. Zombies GOTY Edition,False,excluded: already on Steam when SteamCharts began (July 2012),,,Strategy,2009-05,2012-07,False,False
+400,Portal,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2007-10,2012-07,False,False
+620,Portal 2,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|Adventure,2011-04,2012-07,True,False
+4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,False,excluded: no SteamCharts player data,,,Indie|RPG|Simulation|Strategy,2026-10,,False,False
+3830,Psychonauts,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2006-10,2012-07,False,False
+3241660,R.E.P.O.,False,excluded: less than 3 years since launch,,,Action|Early Access,2025-02,2025-03,True,False
+4262460,ROB RUN,False,excluded: no SteamCharts player data,,,Action|Massively Multiplayer|RPG|Simulation|Free To Play|Early Access,2026-11,,True,True
+1643320,S.T.A.L.K.E.R. 2: Heart of Chornobyl,False,excluded: less than 3 years since launch,,,Action|Adventure|RPG,2024-11,2024-11,False,False
+4500,S.T.A.L.K.E.R.: Shadow of Chernobyl,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|RPG,2007-03,2012-07,True,False
+6060,"STAR WARS™ Battlefront II (Classic, 2005)",False,excluded: already on Steam when SteamCharts began (July 2012),,,Action,2009-07,2012-07,True,False
+3164500,Schedule I,False,excluded: less than 3 years since launch,,,Action|Indie|Simulation|Strategy|Early Access,2025-03,2025-03,True,False
+8930,Sid Meier's Civilization® V,False,excluded: already on Steam when SteamCharts began (July 2012),,,Strategy,2010-09,2012-07,True,False
+629520,Soundpad,False,"excluded: software, not a game",,,Audio Production|Utilities,2017-09,2018-01,False,False
+1840,Source Filmmaker,False,"excluded: software, not a game",,,Animation & Modeling|Video Production,2012-07,2012-07,False,True
+2001120,Split Fiction,False,excluded: less than 3 years since launch,,,Action|Adventure,2025-03,2025-03,True,False
+9900,Star Trek Online,False,excluded: already on Steam when SteamCharts began (July 2012),,,Massively Multiplayer|RPG|Free To Play,2012-01,2012-07,True,True
+2670630,Supermarket Simulator,False,excluded: less than 3 years since launch,,,Casual|Indie|Simulation,2025-06,2024-02,True,False
+2709570,Supermarket Together,False,excluded: less than 3 years since launch,,,Casual|Indie|Simulation|Free To Play,2024-08,2024-08,True,True
+3070070,TCG Card Shop Simulator,False,excluded: less than 3 years since launch,,,Simulation,2026-09,2024-09,False,False
+440,Team Fortress 2,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|Free To Play,2007-10,2012-07,True,True
+2623190,The Elder Scrolls IV: Oblivion Remastered,False,excluded: less than 3 years since launch,,,RPG,2025-04,2025-05,False,False
+2680010,The First Berserker: Khazan,False,excluded: less than 3 years since launch,,,Action|Adventure|RPG,2025-03,2025-04,False,False
+212500,The Lord of the Rings Online™,False,excluded: already on Steam when SteamCharts began (July 2012),,,Action|Adventure|Massively Multiplayer|RPG|Free To Play,2012-06,2012-07,True,True
+207610,The Walking Dead,False,excluded: already on Steam when SteamCharts began (July 2012),,,Adventure,2012-04,2012-07,False,False
+4700,Total War: MEDIEVAL II – Definitive Edition,False,excluded: already on Steam when SteamCharts began (July 2012),,,Strategy,2006-11,2012-07,True,False
+438100,VRChat,False,excluded: almost no players for months after release (e.g. Among Us),,,Adventure|Casual|Massively Multiplayer|Simulation|Sports|Free To Play|Early Access,2017-02,2017-09,True,True
+391460,WARMODE,False,excluded: no SteamCharts player data,,,Action|Free To Play,2019-09,,True,True
+431960,Wallpaper Engine,False,"excluded: software, not a game",,,Casual|Indie|Animation & Modeling|Design & Illustration|Photo Editing|Utilities,2018-11,2016-12,False,False
+2183900,"Warhammer 40,000: Space Marine 2",False,excluded: less than 3 years since launch,,,Action|Adventure|RPG,2024-09,2024-09,True,False
